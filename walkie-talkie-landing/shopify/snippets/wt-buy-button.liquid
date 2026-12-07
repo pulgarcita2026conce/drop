@@ -1,0 +1,29 @@
+{% comment %}
+  Snippet: wt-buy-button.liquid
+  Botón de compra reutilizable para Walkie-Talkie landing.
+
+  Uso:
+    {% render 'wt-buy-button', product: product, label: 'COMPRAR AHORA', size: 'large' %}
+
+  Parámetros:
+    product  — objeto producto de Shopify (obligatorio si no se pasa variant_id)
+    variant_id — ID de variante hardcoded (opcional)
+    label    — texto del botón (default: "COMPRAR AHORA")
+    size     — 'large' | 'small' (default: 'large')
+{% endcomment %}
+
+{% assign _label = label | default: 'COMPRAR AHORA' %}
+{% assign _vid = variant_id %}
+{% unless _vid %}
+  {% if product %}
+    {% assign _vid = product.first_available_variant.id %}
+  {% endif %}
+{% endunless %}
+
+<button
+  class="wt-btn wt-btn-p{% if size == 'small' %} wt-btn-sm{% endif %}"
+  data-variant-id="{{ _vid }}"
+  aria-label="{{ _label }}"
+>
+  🛒 {{ _label }}
+</button>

@@ -1,0 +1,119 @@
+# Guía de instalación en Shopify
+
+Landing: Walkie-Talkies con Cámara – Pack de 2
+
+## Archivos del proyecto
+
+| Archivo | Destino en el tema de Shopify |
+|---|---|
+| `shopify/sections/wt-landing.liquid` | `sections/wt-landing.liquid` |
+| `shopify/templates/page.walkie-talkie.json` | `templates/page.walkie-talkie.json` |
+| `shopify/snippets/wt-buy-button.liquid` | `snippets/wt-buy-button.liquid` (opcional) |
+| `images/*.png`, `images/*.webp` | Contenido > Archivos (o directamente desde el editor de temas) |
+
+`index.html` es solo la vista previa independiente. No se sube a Shopify.
+
+## 1. Crear el producto
+
+1. Admin de Shopify > **Productos > Agregar producto**.
+2. Título: `Walkie-Talkies con Cámara para Niños – Pack de 2`.
+3. Precio: el precio de venta definitivo (ver nota de precio al final).
+4. **No completar "Precio de comparación"** salvo que exista un precio anterior real y demostrable.
+5. Subir las fotos reales del producto (`product-pack.png`, `product-specs.png`, `product-use.webp`, `product-charging.png`).
+6. Inventario: activar seguimiento solo si el proveedor informa stock; si no, marcar "Seguir vendiendo cuando se agote" según tu operación.
+7. Estado: **Activo**, y publicado en el canal **Tienda online**.
+
+## 2. Duplicar el tema antes de tocar código
+
+1. **Tienda online > Temas**.
+2. En el tema actual: **⋯ > Duplicar**. Trabaja siempre sobre la copia.
+
+## 3. Subir los archivos al tema
+
+1. En el tema duplicado: **⋯ > Editar código**.
+2. Carpeta **sections** > *Agregar una nueva sección* > nombre `wt-landing` > pegar el contenido de `wt-landing.liquid` > Guardar.
+3. Carpeta **templates** > *Agregar una nueva plantilla* > tipo **page**, formato **JSON**, nombre `walkie-talkie` > pegar el contenido de `page.walkie-talkie.json` > Guardar.
+4. (Opcional) Carpeta **snippets** > `wt-buy-button` > pegar el contenido.
+
+## 4. Cargar la tipografía
+
+La sección usa **Nunito**. Agrega esto dentro de `<head>` en `layout/theme.liquid`:
+
+```html
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+```
+
+Si no se agrega, la landing usa la fuente del sistema y sigue funcionando.
+
+## 5. Crear la página
+
+1. **Tienda online > Páginas > Agregar página**.
+2. Título: `Walkie-Talkies con Cámara`.
+3. En **Plantilla del tema** elegir `walkie-talkie`.
+4. Guardar. La URL queda como `/pages/walkie-talkies-con-camara` (editable en "Editar SEO").
+
+## 6. Configurar la sección en el editor visual
+
+1. **Tienda online > Temas > Personalizar** (en el tema duplicado).
+2. Selector superior > **Páginas > walkie-talkie**.
+3. Clic en la sección **Walkie-Talkie Landing** y completar:
+
+| Ajuste | Qué poner |
+|---|---|
+| Producto Shopify | El producto creado en el paso 1. **Esto activa el precio real y los botones de compra.** |
+| Imagen del producto | `product-pack.png` |
+| Texto destacado / Subtítulo | Dejar por defecto o ajustar |
+| Mostrar sección de video | Desactivar si aún no hay video |
+| URL del video | URL *embed* de YouTube: `https://www.youtube.com/embed/ID?rel=0` |
+| Imagen – Comunicación con video | Imagen 9:16 generada (ver `prompts/image-prompts.md`) |
+| Imagen – Aventuras | Imagen 9:16 generada |
+| Imagen – Funciones | `product-specs.png` (diagrama del fabricante) |
+| Imagen – Qué incluye | `product-pack.png` u otra foto real del contenido |
+| Barra fija de compra | Activada por defecto; aparece al pasar el hero |
+| Tabla comparativa | Activada por defecto |
+
+4. Las funciones y las preguntas frecuentes son bloques: se pueden agregar, editar, reordenar o eliminar. Mantén en "Función" solo lo que el proveedor haya confirmado.
+
+## 7. Cómo funcionan los botones de compra
+
+- Con un producto conectado, cada botón agrega **1 unidad** de la primera variante disponible al carrito (`/cart/add.js`) y redirige a `/checkout`.
+- Sin producto conectado, los botones son enlaces a la "URL del botón de compra". Úsalo solo como respaldo.
+- El precio mostrado sale del producto, así que cambiarlo en Shopify lo actualiza en toda la landing.
+
+## 8. Ocultar encabezado y pie del tema (opcional, recomendado para tráfico de Meta)
+
+Para que la landing no tenga fugas de navegación, agrega en `layout/theme.liquid`, justo antes de `</head>`:
+
+```liquid
+{% if template.suffix == 'walkie-talkie' %}
+  <style>
+    .shopify-section-group-header-group,
+    .shopify-section-group-footer-group,
+    #shopify-section-header, #shopify-section-footer,
+    #shopify-section-announcement-bar { display: none !important; }
+  </style>
+{% endif %}
+```
+
+Los selectores cubren Dawn y la mayoría de temas OS 2.0. Si tu tema usa otros, revisa con el inspector del navegador.
+
+## 9. Políticas
+
+La landing enlaza a `/policies/refund-policy`, `/policies/shipping-policy`, `/policies/privacy-policy` y `/policies/terms-of-service`. Complétalas en **Configuración > Políticas** antes de publicar; si están vacías, esos enlaces dan error 404.
+
+## 10. Publicar
+
+1. Revisar con `docs/qa-checklist.md`.
+2. **Temas > ⋯ > Publicar** en el tema duplicado.
+3. Usar la URL de la página como destino de los anuncios de Meta.
+
+## Pendientes antes de publicar
+
+- **Precio.** El brief menciona dos valores: $34.990 (información del negocio y sección de oferta) y $36.990 CLP (hero, cierre y objetivo final). La vista previa usa $36.990. En Shopify el precio sale del producto, así que basta con fijarlo ahí. No mostrar uno tachado junto al otro: no hay un precio anterior real.
+- **Datos del proveedor sin confirmar:** alcance de comunicación, resolución de cámara, duración de batería, edad recomendada, resistencia al agua y lista completa de accesorios. La landing no afirma ninguno; agrégalos solo cuando el proveedor los confirme por escrito.
+- **"Cámara HD":** el nombre del producto dice HD, pero la resolución no está confirmada. La landing dice solo "cámara integrada"; confirmar antes de usar "HD" en el título del producto o en anuncios.
+- **Adaptador de pared:** la landing indica que no está incluido porque las fotos del pack solo muestran los cables. Confirmar.
+- **Reseñas:** no hay sección de reseñas activa. Agregarla solo con reseñas reales de compradores.
+- **Imágenes de las secciones 3 y 4** y **video demostrativo.**
