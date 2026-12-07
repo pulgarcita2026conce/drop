@@ -117,7 +117,7 @@
       <div class="wt-ib-txt">
         <span class="wt-ey">Comunicación con video</span>
         <h2 class="wt-d-md">¡AHORA PUEDEN VERSE<br><span class="wt-ty">MIENTRAS HABLAN!</span></h2>
-        <p class="wt-tmut">Una experiencia diferente que combina comunicación y cámara en dos dispositivos.</p>
+        <p class="wt-tmut">Una experiencia diferente que combina comunicación y cámara en dos dispositivos. Cada niño ve y escucha al otro en tiempo real en la pantalla de su walkie-talkie.</p>
       </div>
       <div class="wt-ib-vis">
         {% if section.settings.img_comm %}
@@ -242,9 +242,10 @@
       {% endif %}
       <ul class="wt-ofts">
         <li class="wt-oft"><span class="wt-ochk">✓</span>2 walkie-talkies (rosa + celeste)</li>
-        <li class="wt-oft"><span class="wt-ochk">✓</span>Cámara integrada en cada dispositivo</li>
-        <li class="wt-oft"><span class="wt-ochk">✓</span>Pantalla a color incorporada</li>
-        <li class="wt-oft"><span class="wt-ochk">✓</span>Cambiador de voz</li>
+        <li class="wt-oft"><span class="wt-ochk">✓</span>Video en vivo con pantalla HD</li>
+        <li class="wt-oft"><span class="wt-ochk">✓</span>Cambiador de voz y filtros de video</li>
+        <li class="wt-oft"><span class="wt-ochk">✓</span>Recargables por USB-C, sin pilas</li>
+        <li class="wt-oft"><span class="wt-ochk">✓</span>Alcance de hasta 100 metros</li>
         <li class="wt-oft"><span class="wt-ochk">✓</span>Envío desde Chile (1 a 3 días estimados)</li>
       </ul>
       {% if product_ref %}
@@ -320,11 +321,12 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td>Comunicación inalámbrica</td><td><span class="wt-iyes">✓</span></td><td><span class="wt-iyes">✓</span></td></tr>
-          <tr><td>Cámara integrada</td><td><span class="wt-iyes">✓</span></td><td><span class="wt-ino">✗</span></td></tr>
-          <tr><td>Pantalla a color</td><td><span class="wt-iyes">✓</span></td><td><span class="wt-ino">✗</span></td></tr>
-          <tr><td>Cambiador de voz</td><td><span class="wt-iyes">✓</span></td><td><span class="wt-ina">–</span></td></tr>
-          <tr><td>Carga USB‑C</td><td><span class="wt-iyes">✓</span></td><td><span class="wt-ina">–</span></td></tr>
+          <tr><td>Comunicación por voz</td><td><span class="wt-iyes">✓</span></td><td><span class="wt-iyes">✓</span></td></tr>
+          <tr><td>Video en vivo: se ven mientras hablan</td><td><span class="wt-iyes">✓</span></td><td><span class="wt-ino">✗</span></td></tr>
+          <tr><td>Pantalla HD a color</td><td><span class="wt-iyes">✓</span></td><td><span class="wt-ino">✗</span></td></tr>
+          <tr><td>Cambiador de voz y filtros</td><td><span class="wt-iyes">✓</span></td><td><span class="wt-ina">–</span></td></tr>
+          <tr><td>Recargable por USB‑C, sin pilas</td><td><span class="wt-iyes">✓</span></td><td><span class="wt-ina">–</span></td></tr>
+          <tr><td>Pack de 2 unidades</td><td><span class="wt-iyes">✓</span></td><td><span class="wt-ina">–</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -688,18 +690,130 @@
     {
       "name": "Walkie-Talkie Landing",
       "blocks": [
-        {"type": "feature", "settings": {"text": "Cámara frontal integrada"}},
-        {"type": "feature", "settings": {"text": "Pantalla a color incorporada"}},
-        {"type": "feature", "settings": {"text": "Botón de intercomunicación lateral"}},
-        {"type": "feature", "settings": {"text": "Cambiador de voz"}},
-        {"type": "feature", "settings": {"text": "Micrófono integrado"}},
-        {"type": "feature", "settings": {"text": "Carga por USB Type-C"}},
-        {"type": "feature", "settings": {"text": "Medidas: 5,5 × 2,3 × 12,5 cm"}},
-        {"type": "faq_item", "settings": {"question": "¿Cuántos dispositivos vienen?", "answer": "<p>El pack incluye 2 dispositivos: uno rosa y uno celeste.</p>"}},
-        {"type": "faq_item", "settings": {"question": "¿Los dos tienen cámara?", "answer": "<p>Sí. Ambos dispositivos tienen cámara frontal y pantalla a color.</p>"}},
-        {"type": "faq_item", "settings": {"question": "¿Cuánto demora el envío?", "answer": "<p>Envío desde Chile en 1 a 3 días hábiles estimados, sujeto a cobertura del proveedor logístico.</p>"}},
-        {"type": "faq_item", "settings": {"question": "¿Cómo se carga?", "answer": "<p>Los dispositivos se cargan mediante conector USB Type-C. Los cables de carga se incluyen en el pack.</p>"}},
-        {"type": "faq_item", "settings": {"question": "¿Qué pasa si llega defectuoso?", "answer": "<p>Si el producto llega con algún defecto de fábrica, contáctanos dentro de los plazos de nuestra política de devoluciones.</p>"}}
+        {
+          "type": "feature",
+          "settings": {
+            "text": "Video en vivo: se ven y se escuchan en tiempo real"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "text": "Pantalla HD a color y cámara frontal"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "text": "Cambiador de voz: monstruo, infantil, masculina y original"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "text": "Filtros de video divertidos"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "text": "Conexión privada: solo se comunican los dos dispositivos enlazados"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "text": "Alcance de hasta 100 metros"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "text": "Recargables por USB-C, sin pilas: hasta 7 días en espera"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "text": "Ultralivianos: 63 g cada uno"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "text": "Medidas: 5,5 × 2,3 × 12,5 cm"
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Cuántos dispositivos vienen en el pack?",
+            "answer": "<p>El pack incluye 2 dispositivos: uno rosa y uno celeste, listos para que dos niños los usen juntos.</p>"
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿De verdad pueden verse mientras hablan?",
+            "answer": "<p>Sí. Cada dispositivo tiene cámara frontal y pantalla HD a color, así que los niños se ven y se escuchan en tiempo real.</p>"
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Cómo se conectan y qué alcance tienen?",
+            "answer": "<p>Los dos dispositivos se enlazan entre sí con un emparejamiento individual: solo se comunican las unidades enlazadas. El alcance es de hasta 100 metros.</p>"
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Es una conexión privada?",
+            "answer": "<p>Sí. Usan un emparejamiento individual, por lo que la comunicación es solo entre los dos dispositivos del pack.</p>"
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Qué voces tiene el cambiador de voz?",
+            "answer": "<p>Cuatro modos: monstruo, voz infantil, voz masculina y la voz original. También incluye filtros de video.</p>"
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Usan pilas? ¿Cuánto dura la carga?",
+            "answer": "<p>No usan pilas. Son recargables por USB Type-C y ofrecen hasta 7 días en espera. Los dos cables de carga vienen en el pack; el adaptador de pared no está incluido.</p>"
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Qué trae el pack?",
+            "answer": "<p>2 walkie-talkies, 2 correas para el cuello y 2 cables de carga USB Type-C.</p>"
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Cuánto pesan?",
+            "answer": "<p>Cada unidad pesa 63 g y mide 5,5 × 2,3 × 12,5 cm, un tamaño cómodo para manos pequeñas.</p>"
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Cuánto demora el envío?",
+            "answer": "<p>El envío se realiza desde Chile con un tiempo estimado de 1 a 3 días hábiles, sujeto a cobertura y condiciones del proveedor logístico.</p>"
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Qué pasa si llega defectuoso?",
+            "answer": "<p>Si el producto llega con algún defecto de fábrica, contáctanos dentro de los plazos de nuestra política de cambios y devoluciones.</p>"
+          }
+        }
       ]
     }
   ]

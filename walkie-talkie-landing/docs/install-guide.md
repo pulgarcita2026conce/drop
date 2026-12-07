@@ -112,7 +112,8 @@ La landing enlaza a `/policies/refund-policy`, `/policies/shipping-policy`, `/po
 ## Pendientes antes de publicar
 
 - **Precio.** El brief menciona dos valores: $34.990 (información del negocio y sección de oferta) y $36.990 CLP (hero, cierre y objetivo final). La vista previa usa $36.990. En Shopify el precio sale del producto, así que basta con fijarlo ahí. No mostrar uno tachado junto al otro: no hay un precio anterior real.
-- **Datos del proveedor sin confirmar:** alcance de comunicación, resolución de cámara, duración de batería, edad recomendada, resistencia al agua y lista completa de accesorios. La landing no afirma ninguno; agrégalos solo cuando el proveedor los confirme por escrito.
+- **Datos ya incorporados (según la ficha del proveedor):** video en vivo, pantalla HD, cambiador de voz con 4 modos, filtros de video, emparejamiento privado, alcance de hasta 100 m, hasta 7 días en espera, 63 g por unidad.
+- **Datos aún sin confirmar:** edad recomendada, resistencia al agua, duración de la batería en uso continuo y resolución de la cámara. La landing no afirma ninguno.
 - **"Cámara HD":** el nombre del producto dice HD, pero la resolución no está confirmada. La landing dice solo "cámara integrada"; confirmar antes de usar "HD" en el título del producto o en anuncios.
 - **Adaptador de pared:** la landing indica que no está incluido porque las fotos del pack solo muestran los cables. Confirmar.
 - **Reseñas:** no hay sección de reseñas activa. Agregarla solo con reseñas reales de compradores.

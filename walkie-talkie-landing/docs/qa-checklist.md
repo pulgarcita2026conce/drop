@@ -6,8 +6,8 @@
 - [ ] No hay precio tachado, descuento ni "oferta por tiempo limitado" sin respaldo real.
 - [ ] No hay contadores de stock, urgencia falsa ni temporizadores.
 - [ ] No hay reseñas, calificaciones ni cifras de ventas inventadas.
-- [ ] Todas las características mencionadas están confirmadas por el proveedor (cámara, pantalla a color, cambiador de voz, carga USB-C, medidas 5,5 × 2,3 × 12,5 cm).
-- [ ] No se afirma alcance, resolución, batería, edad recomendada ni resistencia al agua sin confirmación.
+- [ ] Todas las características mencionadas coinciden con la ficha del proveedor (video en vivo, pantalla HD, cambiador de voz, filtros, emparejamiento privado, hasta 100 m, hasta 7 días en espera, 63 g, USB-C, medidas 5,5 × 2,3 × 12,5 cm).
+- [ ] No se afirma edad recomendada, resistencia al agua, batería en uso continuo ni resolución de cámara sin confirmación.
 - [ ] La lista "qué incluye" coincide con lo que llega en la caja.
 - [ ] El plazo de entrega dice "estimado" y "según cobertura".
 - [ ] Las imágenes generadas con IA no muestran funciones que el producto no tiene.
