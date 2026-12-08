@@ -150,6 +150,13 @@
             "question": "¿Llega antes de Navidad?",
             "answer": "<p>El envío sale desde Chile con una entrega estimada de 1 a 3 días hábiles, según la cobertura del proveedor logístico. Si es para Navidad, te recomendamos pedirlo con anticipación.</p>"
           }
+        },
+        "faq-pago": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Qué medios de pago aceptan?",
+            "answer": "<p>Puedes pagar con Mercado Pago usando tarjeta Visa, tarjeta de débito o MACH. El pago se procesa de forma segura a través de Mercado Pago.</p>"
+          }
         }
       },
       "block_order": [
@@ -172,6 +179,7 @@
         "faq-6",
         "faq-7",
         "faq-8",
+        "faq-pago",
         "faq-9",
         "faq-10"
       ]

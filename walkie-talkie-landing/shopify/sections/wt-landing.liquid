@@ -392,6 +392,7 @@
 </section>
 {% endif %}
 
+{% assign pay_line = section.settings.pay_line %}
 <!-- ══ OFFER ══ -->
 <section class="wt-sec wt-sec--offer wt-tc">
   <div class="wt-ctr">
@@ -413,11 +414,13 @@
         <li class="wt-oft"><span class="wt-ochk">✓</span>Alcance de hasta 100 metros</li>
         <li class="wt-oft"><span class="wt-ochk">✓</span>Envío desde Chile (1 a 3 días estimados)</li>
       </ul>
+      {% capture offer_cta %}{% if section.settings.xmas_mode %}🎁 QUIERO REGALAR EL PACK{% else %}🎯 QUIERO MI PACK DE 2{% endif %}{% endcapture %}
       {% if product_ref %}
-        <button class="wt-btn wt-btn-p" data-variant-id="{{ variant_id }}" style="margin:0 auto">🎯 QUIERO MI PACK DE 2</button>
+        <button class="wt-btn wt-btn-p" data-variant-id="{{ variant_id }}" style="margin:0 auto">{{ offer_cta }}</button>
       {% else %}
-        <a href="{{ section.settings.buy_url | default: '#' }}" class="wt-btn wt-btn-p" style="margin:0 auto">🎯 QUIERO MI PACK DE 2</a>
+        <a href="{{ section.settings.buy_url | default: '#' }}" class="wt-btn wt-btn-p" style="margin:0 auto">{{ offer_cta }}</a>
       {% endif %}
+      {% if pay_line != blank %}<span class="wt-opay">🔒 {{ pay_line }}</span>{% endif %}
     </div>
   </div>
 </section>
@@ -432,8 +435,16 @@
     <div class="wt-tgrid">
       <div class="wt-tcard"><div class="wt-ticon">🇨🇱</div><div class="wt-ttx"><h3>Despacho desde Chile</h3><p>Stock en Chile. Sin esperas internacionales.</p></div></div>
       <div class="wt-tcard"><div class="wt-ticon">🚚</div><div class="wt-ttx"><h3>Entrega estimada 1 a 3 días</h3><p>Sujeto a cobertura y condiciones del proveedor.</p></div></div>
-      <div class="wt-tcard"><div class="wt-ticon">🔒</div><div class="wt-ttx"><h3>Compra con confianza</h3><p>Plataforma Shopify con pago seguro.</p></div></div>
+      <div class="wt-tcard"><div class="wt-ticon">🔒</div><div class="wt-ttx"><h3>Compra con confianza</h3><p>Pago seguro con Mercado Pago y políticas de cambio.</p></div></div>
     </div>
+    {% assign pay_list = section.settings.pay_methods | split: ',' %}
+    {% if pay_list.size > 0 %}
+      <p class="wt-ptitle">{{ section.settings.pay_title }}</p>
+      <div class="wt-payrow">
+        {% for pm in pay_list %}<span class="wt-paychip wt-paychip--{{ pm | strip | handleize }}">{{ pm | strip }}</span>{% endfor %}
+      </div>
+      {% if section.settings.pay_note != blank %}<p class="wt-paynote">{{ section.settings.pay_note }}</p>{% endif %}
+    {% endif %}
     <div class="wt-pol-links">
       <a href="{{ shop.url }}/policies/refund-policy">Cambios y devoluciones</a>
       <a href="{{ shop.url }}/policies/shipping-policy">Política de envíos</a>
@@ -654,6 +665,14 @@
 .wt-ticon{font-size:2.5rem;min-width:48px}
 .wt-ttx h3{font-weight:900;font-size:.93rem;text-transform:uppercase;letter-spacing:.05em;color:var(--b1);margin-bottom:.3rem;line-height:1.3}
 .wt-ttx p{font-size:.88rem;color:var(--tx)}
+.wt-ptitle{text-align:center;margin:2.5rem 0 1rem;font-size:.82rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--tx2)}
+.wt-payrow{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;max-width:340px;margin:0 auto}
+.wt-paychip{display:flex;align-items:center;justify-content:center;white-space:nowrap;min-height:46px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem 1rem;font-weight:900;font-size:1rem;color:var(--ink);box-shadow:0 2px 6px rgba(10,42,110,.07)}
+.wt-paychip--mercado-pago{color:#0A7CC4}
+.wt-paychip--visa{font-style:italic;color:#1A1F71;letter-spacing:.03em;font-size:1.15rem;text-transform:uppercase}
+.wt-paychip--mach{color:#5B2BE0;letter-spacing:.04em}
+.wt-paynote{text-align:center;font-size:.9rem;color:var(--tx2);margin-top:.8rem}
+.wt-opay{display:block;margin-top:1rem;font-size:.9rem;font-weight:800;color:#fff}
 .wt-pol-links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:center;margin-top:1.5rem}
 .wt-pol-links a{font-size:.8rem;color:var(--b1);text-decoration:underline;text-underline-offset:2px}
 /* FAQ */
@@ -695,7 +714,7 @@
 @media(prefers-reduced-motion:reduce){.wt-landing *,.wt-landing *::before,.wt-landing *::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 /* Responsive */
 @media(max-width:520px){.wt-cmpt th{padding:.8rem .5rem;font-size:.68rem;letter-spacing:.02em}.wt-cmpt td{padding:.75rem .5rem;font-size:.82rem}}
-@media(min-width:640px){.wt-tgrid{grid-template-columns:1fr 1fr}.wt-steps{grid-template-columns:1fr 1fr 1fr}.wt-step{flex-direction:column}.wt-hero__prod{max-width:340px;margin-bottom:1.5rem}.wt-hero{padding:4rem 1.5rem 3rem}.wt-hero__sub{margin-bottom:1.5rem}}
+@media(min-width:640px){.wt-tgrid{grid-template-columns:1fr 1fr}.wt-payrow{grid-template-columns:repeat(4,auto);max-width:none;justify-content:center}.wt-steps{grid-template-columns:1fr 1fr 1fr}.wt-step{flex-direction:column}.wt-hero__prod{max-width:340px;margin-bottom:1.5rem}.wt-hero{padding:4rem 1.5rem 3rem}.wt-hero__sub{margin-bottom:1.5rem}}
 @media(min-width:860px){.wt-ib-inner{flex-direction:row;align-items:center;text-align:left}.wt-ib-inner--rev{flex-direction:row-reverse}.wt-ib-txt{text-align:left}.wt-ib-txt p{margin:0}.wt-ib-vis{max-width:300px;flex-shrink:0}.wt-tgrid{grid-template-columns:1fr 1fr 1fr}.wt-tcard{flex-direction:column;align-items:flex-start}.wt-btn-p{width:auto}.wt-hero .wt-ctr{display:grid;grid-template-columns:1.15fr .85fr;column-gap:3rem;align-content:center;text-align:left;max-width:1040px;width:100%}.wt-hero .wt-ctr>*{grid-column:1;justify-self:start}.wt-hero .wt-hero__prod{grid-column:2;grid-row:1/span 6;max-width:400px;margin:0;justify-self:center;align-self:center}.wt-hero .wt-hero__sub{margin-left:0}.wt-hero .wt-hero__title{font-size:clamp(2.6rem,4.6vw,3.8rem)}.wt-fi1{left:2%;top:12%}.wt-fi3{left:2%}.wt-hero .wt-cta-blk{align-items:flex-start}}
 {% endstylesheet %}
 
@@ -909,6 +928,35 @@
       "id": "img_final",
       "label": "Imagen – Cierre (momento del regalo)",
       "info": "Opcional. Si queda vacía, se usa la imagen principal (los dos walkie-talkies)."
+    },
+    {
+      "type": "header",
+      "content": "Medios de pago"
+    },
+    {
+      "type": "text",
+      "id": "pay_title",
+      "label": "Título de medios de pago",
+      "default": "Paga seguro con Mercado Pago"
+    },
+    {
+      "type": "text",
+      "id": "pay_methods",
+      "label": "Medios de pago (separados por coma)",
+      "default": "Mercado Pago, Visa, Débito, MACH",
+      "info": "Se muestran como etiquetas. Dejar vacío para ocultar."
+    },
+    {
+      "type": "text",
+      "id": "pay_note",
+      "label": "Nota bajo los medios de pago",
+      "default": "Tu pago se procesa de forma segura a través de Mercado Pago."
+    },
+    {
+      "type": "text",
+      "id": "pay_line",
+      "label": "Línea de pago bajo el botón de la oferta",
+      "default": "Paga con Mercado Pago: Visa · Débito · MACH"
     },
     {
       "type": "header",

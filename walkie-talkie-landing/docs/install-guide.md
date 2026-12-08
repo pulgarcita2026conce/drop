@@ -158,6 +158,12 @@ Los selectores cubren Dawn y la mayoría de temas OS 2.0. Si tu tema usa otros, 
 
 La landing enlaza a `/policies/refund-policy`, `/policies/shipping-policy`, `/policies/privacy-policy` y `/policies/terms-of-service`. Complétalas en **Configuración > Políticas** antes de publicar; si están vacías, esos enlaces dan error 404.
 
+### Medios de pago
+
+La sección de confianza muestra las etiquetas **Mercado Pago, Visa, Débito y MACH**, hay una línea de pago bajo el botón de la oferta y una pregunta frecuente sobre cómo pagar. Los textos se editan en el editor visual, grupo **Medios de pago** (dejar la lista vacía oculta las etiquetas).
+
+Las etiquetas son solo informativas: para que el cliente pueda pagar así, Mercado Pago debe estar activado en **Configuración > Pagos** de la tienda. Si más adelante se suma o se quita un medio, hay que actualizar la lista y la pregunta frecuente para que la página diga lo mismo que el checkout.
+
 ## 10. Publicar
 
 1. Revisar con `docs/qa-checklist.md`.

@@ -174,6 +174,13 @@ button{font-family:var(--font);cursor:pointer}
 .ttx h3{font-weight:900;font-size:.93rem;text-transform:uppercase;letter-spacing:.05em;color:var(--b1);margin-bottom:.3rem;line-height:1.3}
 .ttx p{font-size:.88rem;color:var(--tx)}
 .ptitle{text-align:center;margin:2.5rem 0 1rem;font-size:.82rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--tx2)}
+.payrow{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;max-width:340px;margin:0 auto}
+.paychip{display:flex;align-items:center;justify-content:center;white-space:nowrap;gap:.35rem;min-height:46px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem 1rem;font-weight:900;font-size:1rem;color:var(--ink);box-shadow:0 2px 6px rgba(10,42,110,.07)}
+.paychip.mp{color:#0A7CC4}
+.paychip.visa{font-style:italic;color:#1A1F71;letter-spacing:.03em;font-size:1.15rem}
+.paychip.mach{color:#5B2BE0;letter-spacing:.04em}
+.paynote{text-align:center;font-size:.9rem;color:var(--tx2);margin-top:.8rem}
+.opay{display:block;margin-top:1rem;font-size:.9rem;font-weight:800;color:#fff}
 .polrow{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:center;margin-top:1.5rem}
 .polrow a{font-size:.8rem;color:var(--b1);text-decoration:underline;text-underline-offset:2px}
 
@@ -232,6 +239,7 @@ footer{background:var(--sky);padding:2rem 1.5rem;text-align:center}
   .hprod{margin-bottom:1.5rem;max-width:340px}
   .hsub{margin-bottom:1.5rem}
   .tgrid{grid-template-columns:1fr 1fr}
+  .payrow{grid-template-columns:repeat(4,auto);max-width:none;justify-content:center}
   .steps{grid-template-columns:1fr 1fr 1fr}
   .step{flex-direction:column}
 }
@@ -661,6 +669,7 @@ footer{background:var(--sky);padding:2rem 1.5rem;text-align:center}
         <li class="oft" role="listitem"><span class="ochk" aria-hidden="true">✓</span>Envío desde Chile (1 a 3 días estimados)</li>
       </ul>
       <button class="btn btn-p" onclick="addCart(event)" style="margin:0 auto">🎁 QUIERO REGALAR EL PACK</button>
+      <span class="opay">🔒 Paga con Mercado Pago: Visa · Débito · MACH</span>
     </div>
   </div>
 </section>
@@ -691,11 +700,18 @@ footer{background:var(--sky);padding:2rem 1.5rem;text-align:center}
         <div class="ticon" aria-hidden="true">🔒</div>
         <div class="ttx">
           <h3>Compra con confianza</h3>
-          <p>Plataforma Shopify con pago seguro y políticas de cambio.</p>
+          <p>Pago seguro con Mercado Pago y políticas de cambio.</p>
         </div>
       </div>
     </div>
-    <p class="ptitle">Los medios de pago disponibles se muestran al finalizar la compra</p>
+    <p class="ptitle">Paga seguro con Mercado Pago</p>
+    <div class="payrow" role="list" aria-label="Medios de pago">
+      <span class="paychip mp" role="listitem">🤝 Mercado Pago</span>
+      <span class="paychip visa" role="listitem">VISA</span>
+      <span class="paychip" role="listitem">💳 Débito</span>
+      <span class="paychip mach" role="listitem">MACH</span>
+    </div>
+    <p class="paynote">Tu pago se procesa de forma segura a través de Mercado Pago.</p>
     <nav class="polrow" aria-label="Políticas de la tienda">
       <a href="/policies/refund-policy">Cambios y devoluciones</a>
       <a href="/policies/shipping-policy">Política de envíos</a>
@@ -752,6 +768,10 @@ footer{background:var(--sky);padding:2rem 1.5rem;text-align:center}
       <details class="fi-">
         <summary>¿Cuánto pesan? <span class="fchev">▼</span></summary>
         <div class="fa">Cada unidad pesa 63 g y mide 5,5 × 2,3 × 12,5 cm, un tamaño cómodo para manos pequeñas.</div>
+      </details>
+      <details class="fi-">
+        <summary>¿Qué medios de pago aceptan? <span class="fchev">▼</span></summary>
+        <div class="fa">Puedes pagar con Mercado Pago usando tarjeta Visa, tarjeta de débito o MACH. El pago se procesa de forma segura a través de Mercado Pago.</div>
       </details>
       <details class="fi-">
         <summary>¿Cuánto demora el envío? <span class="fchev">▼</span></summary>
