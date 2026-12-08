@@ -63,7 +63,7 @@ Si no se agrega, la landing usa la fuente del sistema y sigue funcionando.
 | Ajuste | Qué poner |
 |---|---|
 | Producto Shopify | El producto creado en el paso 1. **Esto activa el precio real y los botones de compra.** |
-| Imagen del producto | `product-pack.png` |
+| Imagen del producto | `fotos/00-pack-de-2-unidades.jpg` (los dos walkie-talkies juntos, sin caja ni accesorios, con el texto "Pack de 2 unidades") |
 | Texto destacado / Subtítulo | Dejar por defecto o ajustar |
 | Mostrar sección de video | Desactivar si aún no hay video |
 | URL del video | URL *embed* de YouTube: `https://www.youtube.com/embed/ID?rel=0` |
@@ -73,9 +73,9 @@ Si no se agrega, la landing usa la fuente del sistema y sigue funcionando.
 | Imagen – Funciones (infografía) | `fotos/06-infografia-funciones.jpg` |
 | Imagen – Funciones (acercamientos) | `fotos/07-acercamientos.jpg` |
 | Imagen – Funciones (diagrama del fabricante) | `images/product-specs.png` |
-| Imagen – Qué incluye | `images/product-pack.png` u otra foto real del contenido |
+| Imagen – Qué incluye | `fotos/00-pack-de-2-base.jpg` (los dos dispositivos, sin texto) |
 | Imagen – Comparación | `fotos/08-comparacion.jpg` |
-| Imagen – Cierre (momento del regalo) | `fotos/05-momento-regalo.jpg` |
+| Imagen – Cierre | Dejar vacía: usa la imagen principal con los dos walkie-talkies. Opcional: `fotos/05-momento-regalo.jpg` |
 
 ### Campaña de Navidad (ángulo "un regalo, dos niños")
 
@@ -87,9 +87,34 @@ La sección trae el ajuste **Activar campaña de Navidad** (activado por defecto
 
 | Ajuste | Archivo |
 |---|---|
-| Navidad – Abren la misma caja | `fotos/n1-abren-la-caja.jpg` |
-| Navidad – Juegan los dos | `fotos/n2-juegan-los-dos.jpg` |
-| Navidad – Abrazo con el abuelo | `fotos/n3-abrazo.jpg` |
+| Navidad – Abren la misma caja | `fotos/n1-abren-la-caja-burbuja.webp` |
+| Navidad – Juegan los dos | `fotos/n2-juegan-los-dos-burbuja.webp` |
+| Navidad – Abrazo con el abuelo | `fotos/n3-abrazo-burbuja.webp` |
+| Navidad – Niña pensando | `fotos/g1-nina-feliz-burbuja.webp` |
+| Navidad – Conversación (chat) | `creativos/whatsapp-01-tata-e-hija.jpg` (si queda vacía, el bloque no se muestra) |
+
+Las versiones `-burbuja.webp` traen el marco redondeado y la burbuja de pensamiento que sobresale de la foto; por eso esos bloques no les agregan borde ni sombra. Las mismas fotos sin burbuja están en `fotos/` como `.jpg`.
+
+### Plantilla de producto
+
+Además de la plantilla de página, se incluye `templates/product.walkie-talkie.json`. Si se asigna al producto (Productos > el producto > Plantilla de tema), la sección toma el precio y el botón de compra de ese producto sin tener que elegirlo en el ajuste "Producto Shopify".
+
+### Creativos para anuncios (`creativos/`)
+
+Pensados para celular, listos para subir a Meta:
+
+| Archivo | Formato | Uso |
+|---|---|---|
+| `historia-01-un-regalo-dos-sonrisas.jpg` | 9:16 | Historia / Reel: "uno para ella, uno para él" |
+| `historia-02-tata-abrazo.jpg` | 9:16 | Historia: pensamiento del abuelo |
+| `historia-03-nina-pensando.jpg` | 9:16 | Historia: pensamiento de la niña |
+| `whatsapp-01-tata-e-hija.jpg` | 9:16 | Conversación ilustrativa abuelo–hija |
+| `whatsapp-02-grupo-familia.jpg` | 9:16 | Conversación ilustrativa del grupo familiar (regala el hermano mayor) |
+| `feed-01-se-ven-mientras-juegan.jpg` | 4:5 | Feed: explica el producto con etiquetas |
+
+- Las conversaciones son ilustrativas: no son mensajes de clientes ni testimonios, y no deben presentarse como tales.
+- Meta puede rechazar anuncios que imitan funciones de la interfaz (chats, botones, barras de historia). Si alguno es rechazado, usar las historias 02 y 03 o el feed 01, que no imitan un chat.
+- No se revisó ninguna pieza de la cuenta Desechables Chiguayante para hacerlos.
 
 Después de Navidad: desactivar el ajuste y eliminar los dos bloques de preguntas frecuentes navideñas ("¿Sirve como un solo regalo para dos niños?" puede quedarse; "¿Llega antes de Navidad?" se elimina). La página vuelve sola a la versión normal.
 

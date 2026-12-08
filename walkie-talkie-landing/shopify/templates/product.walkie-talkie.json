@@ -1,0 +1,183 @@
+{
+  "sections": {
+    "wt-landing": {
+      "type": "wt-landing",
+      "settings": {
+        "price_display": "$36.990 CLP",
+        "hero_highlight": "AHORA TAMBIÉN",
+        "hero_subtitle": "Dos walkie-talkies con cámara integrada para que los niños se comuniquen, se vean y creen sus propias aventuras.",
+        "show_video": true,
+        "video_url": "",
+        "show_sticky": true,
+        "show_comparison": true,
+        "xmas_mode": true
+      },
+      "blocks": {
+        "feature-1": {
+          "type": "feature",
+          "settings": {
+            "text": "Video en vivo: se ven y se escuchan en tiempo real"
+          }
+        },
+        "feature-2": {
+          "type": "feature",
+          "settings": {
+            "text": "Pantalla HD a color y cámara frontal"
+          }
+        },
+        "feature-3": {
+          "type": "feature",
+          "settings": {
+            "text": "Cambiador de voz: monstruo, infantil, masculina y original"
+          }
+        },
+        "feature-4": {
+          "type": "feature",
+          "settings": {
+            "text": "Filtros de video divertidos"
+          }
+        },
+        "feature-5": {
+          "type": "feature",
+          "settings": {
+            "text": "Conexión privada: solo se comunican los dos dispositivos enlazados"
+          }
+        },
+        "feature-6": {
+          "type": "feature",
+          "settings": {
+            "text": "Alcance de hasta 100 metros"
+          }
+        },
+        "feature-7": {
+          "type": "feature",
+          "settings": {
+            "text": "Recargables por USB-C, sin pilas: hasta 7 días en espera"
+          }
+        },
+        "feature-8": {
+          "type": "feature",
+          "settings": {
+            "text": "Ultralivianos: 63 g cada uno"
+          }
+        },
+        "feature-9": {
+          "type": "feature",
+          "settings": {
+            "text": "Medidas: 5,5 × 2,3 × 12,5 cm"
+          }
+        },
+        "faq-1": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Cuántos dispositivos vienen en el pack?",
+            "answer": "<p>El pack incluye 2 dispositivos: uno rosa y uno celeste, listos para que dos niños los usen juntos.</p>"
+          }
+        },
+        "faq-2": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿De verdad pueden verse mientras hablan?",
+            "answer": "<p>Sí. Cada dispositivo tiene cámara frontal y pantalla HD a color, así que los niños se ven y se escuchan en tiempo real.</p>"
+          }
+        },
+        "faq-3": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Cómo se conectan y qué alcance tienen?",
+            "answer": "<p>Los dos dispositivos se enlazan entre sí con un emparejamiento individual: solo se comunican las unidades enlazadas. El alcance es de hasta 100 metros.</p>"
+          }
+        },
+        "faq-4": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Es una conexión privada?",
+            "answer": "<p>Sí. Usan un emparejamiento individual, por lo que la comunicación es solo entre los dos dispositivos del pack.</p>"
+          }
+        },
+        "faq-5": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Qué voces tiene el cambiador de voz?",
+            "answer": "<p>Cuatro modos: monstruo, voz infantil, voz masculina y la voz original. También incluye filtros de video.</p>"
+          }
+        },
+        "faq-6": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Usan pilas? ¿Cuánto dura la carga?",
+            "answer": "<p>No usan pilas. Son recargables por USB Type-C y ofrecen hasta 7 días en espera. Los dos cables de carga vienen en el pack; el adaptador de pared no está incluido.</p>"
+          }
+        },
+        "faq-7": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Qué trae el pack?",
+            "answer": "<p>2 walkie-talkies, 2 correas para el cuello y 2 cables de carga USB Type-C.</p>"
+          }
+        },
+        "faq-8": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Cuánto pesan?",
+            "answer": "<p>Cada unidad pesa 63 g y mide 5,5 × 2,3 × 12,5 cm, un tamaño cómodo para manos pequeñas.</p>"
+          }
+        },
+        "faq-9": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Cuánto demora el envío?",
+            "answer": "<p>El envío se realiza desde Chile con un tiempo estimado de 1 a 3 días hábiles, sujeto a cobertura y condiciones del proveedor logístico.</p>"
+          }
+        },
+        "faq-10": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Qué pasa si llega defectuoso?",
+            "answer": "<p>Si el producto llega con algún defecto de fábrica, contáctanos dentro de los plazos de nuestra política de cambios y devoluciones.</p>"
+          }
+        },
+        "faq-nav-1": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Sirve como un solo regalo para dos niños?",
+            "answer": "<p>Sí. El pack trae dos walkie-talkies, uno rosado y uno celeste, cada uno con su correa y su cable de carga. Con una sola compra quedan los dos niños con el suyo.</p>"
+          }
+        },
+        "faq-nav-2": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Llega antes de Navidad?",
+            "answer": "<p>El envío sale desde Chile con una entrega estimada de 1 a 3 días hábiles, según la cobertura del proveedor logístico. Si es para Navidad, te recomendamos pedirlo con anticipación.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "feature-1",
+        "feature-2",
+        "feature-3",
+        "feature-4",
+        "feature-5",
+        "feature-6",
+        "feature-7",
+        "feature-8",
+        "feature-9",
+        "faq-nav-1",
+        "faq-nav-2",
+        "faq-1",
+        "faq-2",
+        "faq-3",
+        "faq-4",
+        "faq-5",
+        "faq-6",
+        "faq-7",
+        "faq-8",
+        "faq-9",
+        "faq-10"
+      ]
+    }
+  },
+  "order": [
+    "wt-landing"
+  ]
+}

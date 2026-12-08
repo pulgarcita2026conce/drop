@@ -10,7 +10,7 @@
   4. En el editor visual, asigna el template "page.walkie-talkie" a esa página
 {% endcomment %}
 
-{% assign product_ref = section.settings.product %}
+{% assign product_ref = section.settings.product | default: product %}
 {% assign variant_id = '' %}
 {% if product_ref %}
   {% assign variant_id = product_ref.first_available_variant.id %}
@@ -106,7 +106,7 @@
       </div>
       {% if section.settings.img_xmas_1 %}
         <div class="wt-ib-vis">
-          <figure class="wt-info-fig">
+          <figure class="wt-info-fig wt-info-fig--pop">
             <img src="{{ section.settings.img_xmas_1 | image_url: width: 720 }}"
                  alt="{{ section.settings.img_xmas_1.alt | default: 'Dos niños abren juntos una caja de regalo junto al árbol de Navidad y encuentran dos walkie-talkies con cámara' }}"
                  loading="lazy" width="360">
@@ -127,13 +127,41 @@
       </div>
       {% if section.settings.img_xmas_2 %}
         <div class="wt-ib-vis">
-          <figure class="wt-info-fig">
+          <figure class="wt-info-fig wt-info-fig--pop">
             <img src="{{ section.settings.img_xmas_2 | image_url: width: 720 }}"
                  alt="{{ section.settings.img_xmas_2.alt | default: 'Un niño ve a su hermana en la pantalla del walkie-talkie mientras ella le habla desde el árbol de Navidad' }}"
                  loading="lazy" width="360">
           </figure>
         </div>
       {% endif %}
+    </div>
+  </div>
+</section>
+<section class="wt-ib wt-ib--800">
+  <div class="wt-ctr">
+    <div class="wt-ib-inner">
+      <div class="wt-ib-txt">
+        <span class="wt-ey">Lo que van a pensar al abrirlo</span>
+        <h2 class="wt-d-md">¡YA ESTÁN PLANEANDO<br><span class="wt-ty">A QUÉ VAN A JUGAR!</span></h2>
+        <p class="wt-tmut">En el depto, en el patio o en el campo: cuando lleguen los primos, ya saben a qué van a jugar.</p>
+      </div>
+      <div class="wt-ib-vis">
+        {% if section.settings.img_xmas_girl %}
+          <figure class="wt-info-fig wt-info-fig--pop">
+            <img src="{{ section.settings.img_xmas_girl | image_url: width: 720 }}"
+                 alt="{{ section.settings.img_xmas_girl.alt | default: 'Niña feliz abraza su walkie-talkie con cámara y piensa en jugar con su primo' }}"
+                 loading="lazy" width="360">
+          </figure>
+        {% endif %}
+        <div class="wt-midcta">
+          <span class="wt-midcta__price">Pack de 2 · {% if product_ref %}{{ product_ref.price | money }}{% else %}{{ section.settings.price_display | default: "$36.990 CLP" }}{% endif %}</span>
+          {% if product_ref %}
+            <button class="wt-btn wt-btn-p" data-variant-id="{{ variant_id }}">🎁 REGALAR EL PACK DE 2</button>
+          {% else %}
+            <a href="{{ section.settings.buy_url | default: '#' }}" class="wt-btn wt-btn-p">🎁 REGALAR EL PACK DE 2</a>
+          {% endif %}
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -319,6 +347,28 @@
   </div>
 </section>
 
+{% if section.settings.xmas_mode and section.settings.img_xmas_chat %}
+<section class="wt-ib wt-ib--800">
+  <div class="wt-ctr">
+    <div class="wt-ib-inner wt-ib-inner--rev">
+      <div class="wt-ib-txt">
+        <span class="wt-ey">La conversación de cada Navidad</span>
+        <h2 class="wt-d-md">“¿QUÉ LES REGALO<br><span class="wt-ty">A LOS NIÑOS?”</span></h2>
+        <p class="wt-tmut">Si son dos, la respuesta cabe en una sola caja: uno para cada uno, y se ven mientras hablan.</p>
+      </div>
+      <div class="wt-ib-vis">
+        <figure class="wt-info-fig wt-info-fig--chat">
+          <img src="{{ section.settings.img_xmas_chat | image_url: width: 720 }}"
+               alt="{{ section.settings.img_xmas_chat.alt | default: 'Conversación ilustrativa: el Tata pregunta qué regalar a los dos niños y su hija le muestra el pack de 2 walkie-talkies con cámara' }}"
+               loading="lazy" width="300">
+        </figure>
+        <p class="wt-cap">Conversación ilustrativa</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
 {% if section.settings.xmas_mode %}
 <section class="wt-ib wt-ib--700">
   <div class="wt-ctr">
@@ -330,7 +380,7 @@
       </div>
       {% if section.settings.img_xmas_3 %}
         <div class="wt-ib-vis">
-          <figure class="wt-info-fig">
+          <figure class="wt-info-fig wt-info-fig--pop">
             <img src="{{ section.settings.img_xmas_3 | image_url: width: 720 }}"
                  alt="{{ section.settings.img_xmas_3.alt | default: 'Un abuelo abraza a sus dos nietos junto al árbol de Navidad; cada niño lleva su walkie-talkie colgado al cuello' }}"
                  loading="lazy" width="360">
@@ -629,6 +679,12 @@
 .wt-cmp-note{margin-top:1rem;font-size:.76rem;color:var(--tx2);text-align:center}
 /* Final CTA */
 .wt-fc-sub{max-width:520px;margin:0 auto 1.5rem;font-size:1.1rem;font-weight:600;color:var(--tx)}
+.wt-info-fig--pop img{border:0;box-shadow:none;border-radius:0}
+.wt-info-fig--chat{max-width:300px;margin:0 auto}
+.wt-cap{margin-top:.7rem;font-size:.76rem;color:var(--tx2);text-align:center}
+.wt-midcta{text-align:center;margin-top:2rem}
+.wt-midcta__price{display:block;font-weight:900;font-size:1.5rem;color:var(--ink);margin-bottom:.6rem}
+.wt-midcta .wt-btn{margin:0 auto}
 .wt-ib-vis--stack{display:flex;flex-direction:column;gap:1rem}
 .wt-cmp-img{max-width:520px;margin:0 auto 1.5rem}
 .wt-fc-prod.wt-fc-prod--photo{max-width:340px}
@@ -733,19 +789,31 @@
       "type": "image_picker",
       "id": "img_xmas_1",
       "label": "Navidad – Abren la misma caja",
-      "info": "Subir fotos/n1-abren-la-caja.jpg"
+      "info": "Subir fotos/n1-abren-la-caja-burbuja.webp"
     },
     {
       "type": "image_picker",
       "id": "img_xmas_2",
       "label": "Navidad – Juegan los dos",
-      "info": "Subir fotos/n2-juegan-los-dos.jpg"
+      "info": "Subir fotos/n2-juegan-los-dos-burbuja.webp"
     },
     {
       "type": "image_picker",
       "id": "img_xmas_3",
       "label": "Navidad – Abrazo con el abuelo",
-      "info": "Subir fotos/n3-abrazo.jpg"
+      "info": "Subir fotos/n3-abrazo-burbuja.webp"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_xmas_girl",
+      "label": "Navidad – Niña pensando",
+      "info": "Subir fotos/g1-nina-feliz-burbuja.webp"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_xmas_chat",
+      "label": "Navidad – Conversación (chat)",
+      "info": "Subir creativos/whatsapp-01-tata-e-hija.jpg. Si queda vacía, el bloque no se muestra."
     },
     {
       "type": "header",
@@ -754,7 +822,8 @@
     {
       "type": "image_picker",
       "id": "hero_image",
-      "label": "Imagen del producto (pack de 2)"
+      "label": "Imagen del producto (pack de 2)",
+      "info": "Subir fotos/00-pack-de-2-unidades.jpg (los dos walkie-talkies juntos, sin accesorios, con el texto Pack de 2 unidades)."
     },
     {
       "type": "text",
@@ -826,7 +895,8 @@
     {
       "type": "image_picker",
       "id": "included_image",
-      "label": "Imagen – Qué incluye (pack completo)"
+      "label": "Imagen – Qué incluye (pack completo)",
+      "info": "Subir fotos/00-pack-de-2-base.jpg"
     },
     {
       "type": "image_picker",
@@ -838,7 +908,7 @@
       "type": "image_picker",
       "id": "img_final",
       "label": "Imagen – Cierre (momento del regalo)",
-      "info": "Subir fotos/05-momento-regalo.jpg. Si queda vacía, se usa la imagen principal."
+      "info": "Opcional. Si queda vacía, se usa la imagen principal (los dos walkie-talkies)."
     },
     {
       "type": "header",
