@@ -9,7 +9,8 @@
         "show_video": true,
         "video_url": "",
         "show_sticky": true,
-        "show_comparison": true
+        "show_comparison": true,
+        "xmas_mode": true
       },
       "blocks": {
         "feature-1": {
@@ -135,6 +136,20 @@
             "question": "¿Qué pasa si llega defectuoso?",
             "answer": "<p>Si el producto llega con algún defecto de fábrica, contáctanos dentro de los plazos de nuestra política de cambios y devoluciones.</p>"
           }
+        },
+        "faq-nav-1": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Sirve como un solo regalo para dos niños?",
+            "answer": "<p>Sí. El pack trae dos walkie-talkies, uno rosado y uno celeste, cada uno con su correa y su cable de carga. Con una sola compra quedan los dos niños con el suyo.</p>"
+          }
+        },
+        "faq-nav-2": {
+          "type": "faq_item",
+          "settings": {
+            "question": "¿Llega antes de Navidad?",
+            "answer": "<p>El envío sale desde Chile con una entrega estimada de 1 a 3 días hábiles, según la cobertura del proveedor logístico. Si es para Navidad, te recomendamos pedirlo con anticipación.</p>"
+          }
         }
       },
       "block_order": [
@@ -147,6 +162,8 @@
         "feature-7",
         "feature-8",
         "feature-9",
+        "faq-nav-1",
+        "faq-nav-2",
         "faq-1",
         "faq-2",
         "faq-3",

@@ -77,6 +77,24 @@ Si no se agrega, la landing usa la fuente del sistema y sigue funcionando.
 | Imagen – Comparación | `fotos/08-comparacion.jpg` |
 | Imagen – Cierre (momento del regalo) | `fotos/05-momento-regalo.jpg` |
 
+### Campaña de Navidad (ángulo "un regalo, dos niños")
+
+La sección trae el ajuste **Activar campaña de Navidad** (activado por defecto). Con él:
+
+- El hero pasa a "¡Un regalo, dos sonrisas esta Navidad!" y el botón a "Regalar el pack de 2".
+- Se agregan tres bloques: "Una sola caja, y juegan los dos", "El regalo que los junta a jugar" y "Dos nietos, dos sobrinos, un solo regalo".
+- La oferta y el cierre cambian a su versión navideña.
+
+| Ajuste | Archivo |
+|---|---|
+| Navidad – Abren la misma caja | `fotos/n1-abren-la-caja.jpg` |
+| Navidad – Juegan los dos | `fotos/n2-juegan-los-dos.jpg` |
+| Navidad – Abrazo con el abuelo | `fotos/n3-abrazo.jpg` |
+
+Después de Navidad: desactivar el ajuste y eliminar los dos bloques de preguntas frecuentes navideñas ("¿Sirve como un solo regalo para dos niños?" puede quedarse; "¿Llega antes de Navidad?" se elimina). La página vuelve sola a la versión normal.
+
+No prometer "llega antes de Navidad" en la página ni en los anuncios sin una fecha límite de pedido confirmada por el proveedor.
+
 ### Sobre las fotos de la carpeta `fotos/`
 
 - Son imágenes referenciales generadas con IA a partir de las fotos reales del producto. No son fotos de clientes ni testimonios.

@@ -51,13 +51,23 @@
   <span class="wt-fi wt-fi3" aria-hidden="true">📡</span>
   <span class="wt-fi wt-fi4" aria-hidden="true">⚡</span>
   <div class="wt-ctr">
-    <div class="wt-hero__badge">🎁 &nbsp;Pack de 2 dispositivos</div>
-    <h1 class="wt-hero__title">
-      ¡LA DIVERSIÓN<br>
-      <span class="wt-ty">{{ section.settings.hero_highlight | default: "AHORA TAMBIÉN" }}</span><br>
-      SE VE!
-    </h1>
-    <p class="wt-hero__sub">{{ section.settings.hero_subtitle | default: "Dos walkie-talkies con cámara integrada para que los niños se comuniquen, se vean y creen sus propias aventuras." }}</p>
+    {% if section.settings.xmas_mode %}
+      <div class="wt-hero__badge">🎄 &nbsp;Navidad · Pack de 2 dispositivos</div>
+      <h1 class="wt-hero__title">
+        ¡UN REGALO,<br>
+        <span class="wt-ty">DOS SONRISAS</span><br>
+        ESTA NAVIDAD!
+      </h1>
+      <p class="wt-hero__sub">Dos walkie-talkies con cámara en un solo regalo: abren la misma caja, cada uno encuentra el suyo y juegan juntos viéndose en la pantalla.</p>
+    {% else %}
+      <div class="wt-hero__badge">🎁 &nbsp;Pack de 2 dispositivos</div>
+      <h1 class="wt-hero__title">
+        ¡LA DIVERSIÓN<br>
+        <span class="wt-ty">{{ section.settings.hero_highlight | default: "AHORA TAMBIÉN" }}</span><br>
+        SE VE!
+      </h1>
+      <p class="wt-hero__sub">{{ section.settings.hero_subtitle | default: "Dos walkie-talkies con cámara integrada para que los niños se comuniquen, se vean y creen sus propias aventuras." }}</p>
+    {% endif %}
     {% if section.settings.hero_image %}
       <figure class="wt-hero__prod">
         <img src="{{ section.settings.hero_image | image_url: width: 880 }}"
@@ -75,14 +85,59 @@
     {% endif %}
     <div class="wt-cta-blk">
       {% if product_ref %}
-        <button class="wt-btn wt-btn-p" data-variant-id="{{ variant_id }}">🛒 COMPRAR AHORA</button>
+        <button class="wt-btn wt-btn-p" data-variant-id="{{ variant_id }}">{% if section.settings.xmas_mode %}🎁 REGALAR EL PACK DE 2{% else %}🛒 COMPRAR AHORA{% endif %}</button>
       {% else %}
-        <a href="{{ section.settings.buy_url | default: '#' }}" class="wt-btn wt-btn-p">🛒 COMPRAR AHORA</a>
+        <a href="{{ section.settings.buy_url | default: '#' }}" class="wt-btn wt-btn-p">{% if section.settings.xmas_mode %}🎁 REGALAR EL PACK DE 2{% else %}🛒 COMPRAR AHORA{% endif %}</a>
       {% endif %}
       <p class="wt-cta-note"><span class="wt-dot-live" aria-hidden="true"></span>Entrega estimada de 1 a 3 días, según cobertura</p>
     </div>
   </div>
 </section>
+
+<!-- ══ NAVIDAD ══ -->
+{% if section.settings.xmas_mode %}
+<section class="wt-ib wt-ib--800">
+  <div class="wt-ctr">
+    <div class="wt-ib-inner">
+      <div class="wt-ib-txt">
+        <span class="wt-ey">Esta Navidad</span>
+        <h2 class="wt-d-md">¡UNA SOLA CAJA,<br><span class="wt-ty">Y JUEGAN LOS DOS!</span></h2>
+        <p class="wt-tmut">Hermanos, primos o mejores amigos: abren el mismo regalo y cada uno se queda con el suyo, uno rosado y uno celeste. Nadie espera su turno, porque este regalo se juega de a dos.</p>
+      </div>
+      {% if section.settings.img_xmas_1 %}
+        <div class="wt-ib-vis">
+          <figure class="wt-info-fig">
+            <img src="{{ section.settings.img_xmas_1 | image_url: width: 720 }}"
+                 alt="{{ section.settings.img_xmas_1.alt | default: 'Dos niños abren juntos una caja de regalo junto al árbol de Navidad y encuentran dos walkie-talkies con cámara' }}"
+                 loading="lazy" width="360">
+          </figure>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="wt-ib wt-ib--700">
+  <div class="wt-ctr">
+    <div class="wt-ib-inner wt-ib-inner--rev">
+      <div class="wt-ib-txt">
+        <span class="wt-ey">Para compartir</span>
+        <h2 class="wt-d-md">EL REGALO QUE<br><span class="wt-ty">LOS JUNTA A JUGAR</span></h2>
+        <p class="wt-tmut">Se buscan por la casa, se saludan desde el patio y se ríen al verse en la pantalla. Más que un juguete, les regalas una razón para jugar juntos.</p>
+      </div>
+      {% if section.settings.img_xmas_2 %}
+        <div class="wt-ib-vis">
+          <figure class="wt-info-fig">
+            <img src="{{ section.settings.img_xmas_2 | image_url: width: 720 }}"
+                 alt="{{ section.settings.img_xmas_2.alt | default: 'Un niño ve a su hermana en la pantalla del walkie-talkie mientras ella le habla desde el árbol de Navidad' }}"
+                 loading="lazy" width="360">
+          </figure>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+{% endif %}
 
 <!-- ══ VIDEO ══ -->
 {% if section.settings.show_video %}
@@ -264,11 +319,34 @@
   </div>
 </section>
 
+{% if section.settings.xmas_mode %}
+<section class="wt-ib wt-ib--700">
+  <div class="wt-ctr">
+    <div class="wt-ib-inner">
+      <div class="wt-ib-txt">
+        <span class="wt-ey">Del abuelo, la tía, el papá o el hermano mayor</span>
+        <h2 class="wt-d-md">DOS NIETOS, DOS SOBRINOS,<br><span class="wt-ty">UN SOLO REGALO</span></h2>
+        <p class="wt-tmut">Un pack, dos walkie-talkies y nadie se queda mirando: {% if product_ref %}{{ product_ref.price | money }}{% else %}{{ section.settings.price_display | default: "$36.990 CLP" }}{% endif %} por el regalo completo. El abrazo corre por cuenta de ellos.</p>
+      </div>
+      {% if section.settings.img_xmas_3 %}
+        <div class="wt-ib-vis">
+          <figure class="wt-info-fig">
+            <img src="{{ section.settings.img_xmas_3 | image_url: width: 720 }}"
+                 alt="{{ section.settings.img_xmas_3.alt | default: 'Un abuelo abraza a sus dos nietos junto al árbol de Navidad; cada niño lleva su walkie-talkie colgado al cuello' }}"
+                 loading="lazy" width="360">
+          </figure>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <!-- ══ OFFER ══ -->
 <section class="wt-sec wt-sec--offer wt-tc">
   <div class="wt-ctr">
     <div class="wt-sh">
-      <h2 class="wt-d-md">¡LLEVA TU PACK DE<br><span class="wt-ty">2 WALKIE-TALKIES!</span></h2>
+      <h2 class="wt-d-md">{% if section.settings.xmas_mode %}¡UN REGALO<br><span class="wt-ty">PARA DOS NIÑOS!</span>{% else %}¡LLEVA TU PACK DE<br><span class="wt-ty">2 WALKIE-TALKIES!</span>{% endif %}</h2>
     </div>
     <div class="wt-ocard">
       <span class="wt-ey">Lo que incluye tu pack</span>
@@ -382,8 +460,13 @@
 <!-- ══ FINAL CTA ══ -->
 <section class="wt-sec wt-sec--fc wt-tc">
   <div class="wt-ctr" style="position:relative;z-index:2">
-    <h2 class="wt-d-xl" style="margin-bottom:1rem">¡QUE COMIENCE<br><span class="wt-tsk">LA AVENTURA!</span></h2>
-    <p class="wt-fc-sub">Dos dispositivos, una experiencia diferente y muchas aventuras por descubrir.</p>
+    {% if section.settings.xmas_mode %}
+      <h2 class="wt-d-xl" style="margin-bottom:1rem">ESTA NAVIDAD,<br><span class="wt-tsk">REGALA TIEMPO JUNTOS</span></h2>
+      <p class="wt-fc-sub">Un solo regalo, dos niños jugando y un recuerdo para toda la familia.</p>
+    {% else %}
+      <h2 class="wt-d-xl" style="margin-bottom:1rem">¡QUE COMIENCE<br><span class="wt-tsk">LA AVENTURA!</span></h2>
+      <p class="wt-fc-sub">Dos dispositivos, una experiencia diferente y muchas aventuras por descubrir.</p>
+    {% endif %}
     {% if section.settings.img_final %}
       <figure class="wt-fc-prod wt-fc-prod--photo">
         <img src="{{ section.settings.img_final | image_url: width: 720 }}"
@@ -634,6 +717,35 @@
       "id": "show_sticky",
       "label": "Mostrar barra fija de compra al hacer scroll",
       "default": true
+    },
+    {
+      "type": "header",
+      "content": "Campaña de Navidad"
+    },
+    {
+      "type": "checkbox",
+      "id": "xmas_mode",
+      "label": "Activar campaña de Navidad",
+      "default": true,
+      "info": "Cambia el título, agrega las secciones de regalo para dos niños y el cierre navideño. Desactívala después de Navidad para volver a la versión normal."
+    },
+    {
+      "type": "image_picker",
+      "id": "img_xmas_1",
+      "label": "Navidad – Abren la misma caja",
+      "info": "Subir fotos/n1-abren-la-caja.jpg"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_xmas_2",
+      "label": "Navidad – Juegan los dos",
+      "info": "Subir fotos/n2-juegan-los-dos.jpg"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_xmas_3",
+      "label": "Navidad – Abrazo con el abuelo",
+      "info": "Subir fotos/n3-abrazo.jpg"
     },
     {
       "type": "header",
