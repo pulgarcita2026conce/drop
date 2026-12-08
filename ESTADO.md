@@ -12,7 +12,7 @@
 | Pieza | Estado | Repo | Drive |
 |---|---|---|---|
 | Réplica unboxing (sin audio) | Lista | `creativos/walkie-replica/` | `drop/walkie-replica-unboxing` (falta el mp4 final, pesa más de 7,5 MB) |
-| C1 "¡Es mío!" (con voces) | En producción | `creativos/c1-es-mio/` | `drop/c1-es-mio` |
+| C1 "¡Es mío!" (con voces, 20,6 s) | Listo, falta revisión de la usuaria | `creativos/c1-es-mio/` | `drop/c1-es-mio` (clips, imágenes y hoja de tomas; el mp4 final pesa 9,6 MB y no pasa por el conector) |
 | C2 | Pendiente | | |
 | C4 | Pendiente | | |
 
