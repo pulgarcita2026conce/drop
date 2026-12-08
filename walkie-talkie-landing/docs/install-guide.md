@@ -2,6 +2,26 @@
 
 Landing: Walkie-Talkies con Cámara – Pack de 2
 
+## Estado en la tienda (8 de diciembre de 2026)
+
+La landing ya está cargada en la tienda **Llevalo**, pero todavía no es visible para los clientes:
+
+| Qué | Dónde quedó | Estado |
+|---|---|---|
+| Sección y plantillas | Tema **"Landing blanqueador + walkie-talkies"** (copia del tema en vivo) | Sin publicar |
+| Página | `/pages/walkie-talkies` | Creada; se ve en blanco hasta publicar el tema |
+| Producto | "Walkie-Talkies con Cámara para Niños – Pack de 2", $36.990 | Borrador |
+| Imágenes | Contenido > Archivos, con prefijo `wt-` | Listas |
+
+Para dejarla en vivo faltan dos pasos: **publicar ese tema** y **activar el producto** (y publicarlo en el canal Tienda online).
+
+Particularidades de esta tienda:
+
+- El tema en vivo muestra en blanco todo lo que no sea una landing, por eso las plantillas usan el armazón `landing` (`"layout": "landing"`). En otro tema habría que quitar esa línea.
+- La sección carga la tipografía Nunito por sí sola; no hace falta tocar `layout/theme.liquid`.
+- La sección de video está oculta (`show_video: false`) hasta tener el video del proveedor.
+- Los pasos 1 a 6 de más abajo ya están hechos; quedan como referencia.
+
 ## Archivos del proyecto
 
 | Archivo | Destino en el tema de Shopify |
