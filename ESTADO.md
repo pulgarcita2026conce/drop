@@ -12,7 +12,7 @@
 | Pieza | Estado | Repo | Drive |
 |---|---|---|---|
 | Réplica unboxing (sin audio) | Lista | `creativos/walkie-replica/` | `drop/walkie-replica-unboxing` (falta el mp4 final, pesa más de 7,5 MB) |
-| C1 "¡Es mío!" v4 (32 s, igual al v3 pero el cierre lo dice la voz de la mamá, clonada en Cartesia: voz "Mama C1", id 458bd804-cf48-44ea-8589-f7f725456477) | Listo sin música | `creativos/c1-es-mio/c1_es_mio_v4.mp4` | pendiente de subir (pesa 11,2 MB) |
+| C1 "¡Es mío!" v5 (32,5 s, escena de la mamá completa de 4 s; igual al v3 pero el cierre lo dice la voz de la mamá, clonada en Cartesia: voz "Mama C1", id 458bd804-cf48-44ea-8589-f7f725456477) | Listo sin música | `creativos/c1-es-mio/c1_es_mio_v5.mp4` | pendiente de subir (pesa 13,8 MB) |
 | C2 | Pendiente | | |
 | C4 | Pendiente | | |
 
