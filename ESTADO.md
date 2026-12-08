@@ -17,6 +17,7 @@
 | C4 | Pendiente | | |
 
 ## Pendientes
+- C1 v3 (en curso): falta el clip de la mamá de espaldas que se da vuelta (imagen lista: creativos/c1-es-mio/tomas/c8c.png). APIMart sin saldo. Cierre nuevo listo: creativos/c1-es-mio/cierre_landing_cartesia.mp4. Después: música de fondo que elegirá la usuaria.
 - Pixel y VARIANT_ID en la landing.
 - Costo del producto para calcular el punto de equilibrio.
 - Conectar el Instagram de Oklollevo a la cuenta publicitaria.
