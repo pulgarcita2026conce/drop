@@ -89,6 +89,7 @@ button{font-family:var(--font);cursor:pointer}
 .hprice{font-size:clamp(2.5rem,8vw,4rem);font-weight:900;color:var(--ink);line-height:1;display:block;margin-bottom:0}
 #hero .cta-blk{margin-top:1rem;gap:.7rem}
 .hprod img,.fc-prod img{border-radius:24px}
+.fc-prod img{width:100%;height:auto}
 @media(max-width:859px){.fi{display:none}}
 
 /* ═══ S2 – VIDEO ═══ */
@@ -117,6 +118,7 @@ button{font-family:var(--font);cursor:pointer}
 .gbadge{margin-top:1rem;display:flex;align-items:flex-start;gap:.6rem;background:#FFF8DB;border:1px dashed #D9A900;border-radius:12px;padding:.9rem 1rem;font-size:.76rem;color:#5C4A00;line-height:1.5;text-align:left}
 .gbadge strong{color:#7A5F00;display:block;margin-bottom:3px}
 .photo img{width:100%;height:auto;border-radius:var(--r);box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.cmp-img{max-width:520px;margin:0 auto 1.5rem}
 .cap{margin-top:.7rem;font-size:.76rem;color:var(--tx2);text-align:center}
 .feat{list-style:none;display:flex;flex-direction:column;gap:.6rem;text-align:left}
 .feat li{display:flex;align-items:center;gap:.7rem;font-weight:700;font-size:.92rem}
@@ -204,7 +206,7 @@ details.fi-[open] .fchev{transform:rotate(180deg)}
 
 /* ═══ S14 – FINAL CTA ═══ */
 #fc{background:linear-gradient(180deg,#FFFFFF 0%,#E6F6FF 45%,#BFE8FF 100%);text-align:center;padding:6rem 1.5rem}
-.fc-prod{max-width:260px;margin:2rem auto;filter:drop-shadow(0 18px 36px rgba(7,85,201,.28));animation:pflt 4s ease-in-out infinite}
+.fc-prod{max-width:340px;margin:2rem auto;filter:drop-shadow(0 18px 36px rgba(7,85,201,.28));animation:pflt 4s ease-in-out infinite}
 .fc-lbl{font-size:.86rem;font-weight:800;color:var(--tx2);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.4rem}
 .fc-price{display:block;font-size:clamp(2.5rem,8vw,4rem);font-weight:900;color:var(--ink);line-height:1.1;margin-bottom:2rem}
 
@@ -339,11 +341,11 @@ footer{background:var(--sky);padding:2rem 1.5rem;text-align:center}
       </div>
       <div class="ib-vis">
         <figure class="photo">
-          <img src="images/product-use.webp"
-               alt="Niño mirando la pantalla del walkie-talkie celeste, donde se ve a otro niño"
-               width="687" height="697" loading="lazy">
+          <img src="images/foto-01-hermanos-viendose.jpg"
+               alt="Niña mira en la pantalla de su walkie-talkie rosado a su hermano, que la saluda desde el patio con el walkie-talkie celeste"
+               width="1080" height="1341" loading="lazy">
         </figure>
-        <p class="cap">Fotografía del fabricante</p>
+        <p class="cap">Imagen referencial</p>
       </div>
     </div>
   </div>
@@ -363,28 +365,38 @@ footer{background:var(--sky);padding:2rem 1.5rem;text-align:center}
         </p>
       </div>
       <div class="ib-vis">
-        <div class="mw">
-          <div class="mph">
-            <div class="mp mp1">
-              <div class="mp-ico">🧭</div>
-              <div class="mp-lbl">Dos hermanos jugando<br>a ser exploradores</div>
-              <div class="mp-div"></div>
-            </div>
-            <div class="mp mp2">
-              <div class="mp-ico">🔍</div>
-              <div class="mp-lbl">Comunicándose mientras<br>busca una pista</div>
-              <div class="mp-div"></div>
-            </div>
-            <div class="mp mp3">
-              <div class="mp-ico">🎉</div>
-              <div class="mp-lbl">¡Misión cumplida!<br>Celebrando juntos</div>
-            </div>
-          </div>
-        </div>
-        <div class="gbadge">
-          <span style="font-size:1rem;flex-shrink:0;margin-top:1px">🎨</span>
-          <span><strong>IMAGEN PENDIENTE DE GENERACIÓN</strong>Crear imagen 9:16 continua: dos hermanos chilenos en parque jugando exploradores / uno comunicándose con walkie-talkie celeste buscando pista / ambos celebrando al completar misión. Brújulas, mapas, íconos 3D de aventura, fondo exterior soleado, energía y alegría familiar.</span>
-        </div>
+        <figure class="photo">
+          <img src="images/foto-03-aventura-plaza.jpg"
+               alt="Niño escondido tras un árbol en la plaza ve a su hermana en la pantalla del walkie-talkie celeste mientras ella lo busca con el rosado"
+               width="1080" height="1935" loading="lazy">
+        </figure>
+        <p class="cap">Imagen referencial</p>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ S4b – FAMILIA ═══════════════════ -->
+<section class="ib" style="background:var(--bg2)" aria-labelledby="s4bh">
+  <div class="ctr">
+    <div class="ib-inner">
+      <div class="ib-txt">
+        <span class="ey">Para toda la familia</span>
+        <h2 id="s4bh" class="d-md t3d" style="margin-bottom:.75rem">
+          ¡TAMBIÉN PARA JUGAR<br><span class="ty">CON MAMÁ Y PAPÁ!</span>
+        </h2>
+        <p class="b-md" style="color:var(--tx);max-width:480px;margin:0 auto">
+          Conexión privada: solo se comunican los dos dispositivos enlazados. En la casa, el patio o la plaza, con un alcance de hasta 100 metros.
+        </p>
+      </div>
+      <div class="ib-vis">
+        <figure class="photo">
+          <img src="images/foto-02-mama-e-hijo.jpg"
+               alt="Mamá ve a su hijo en la pantalla del walkie-talkie rosado mientras él le habla desde el jardín con el celeste"
+               width="1080" height="1341" loading="lazy">
+        </figure>
+        <p class="cap">Imagen referencial</p>
       </div>
     </div>
   </div>
@@ -419,7 +431,18 @@ footer{background:var(--sky);padding:2rem 1.5rem;text-align:center}
         </div>
       </div>
       <div class="ib-vis">
-        <figure class="specs">
+        <figure class="photo">
+          <img src="images/foto-06-infografia-funciones.jpg"
+               alt="Funciones del walkie-talkie con cámara: antena con alcance de hasta 100 m, cámara frontal, pantalla HD a color, parlante con cambiador de voz, recargable por USB-C"
+               width="1080" height="1341" loading="lazy">
+        </figure>
+        <figure class="photo" style="margin-top:1rem">
+          <img src="images/foto-07-acercamientos.jpg"
+               alt="Acercamientos: cámara frontal, pantalla HD a color y carga por USB-C"
+               width="1080" height="1080" loading="lazy">
+        </figure>
+        <p class="cap">Imágenes referenciales</p>
+        <figure class="specs" style="margin-top:1.25rem">
           <img src="images/product-specs.png"
                alt="Diagrama técnico del walkie-talkie con cámara: antena, botones, pantalla y dimensiones"
                loading="lazy">
@@ -609,6 +632,11 @@ footer{background:var(--sky);padding:2rem 1.5rem;text-align:center}
       <h2 id="s11h" class="d-md t3d" style="margin-bottom:.75rem">¿POR QUÉ ELEGIR UN<br><span class="ty">WALKIE-TALKIE CON CÁMARA?</span></h2>
       <p class="b-md tmut">Compara la experiencia de juego.</p>
     </div>
+    <figure class="photo cmp-img">
+      <img src="images/foto-08-comparacion.jpg"
+           alt="Comparación: con un walkie-talkie tradicional solo se escuchan; con cámara y pantalla HD se ven y se escuchan"
+           width="1080" height="1080" loading="lazy">
+    </figure>
     <div class="cmpw">
       <table class="cmpt">
         <thead>
@@ -654,7 +682,7 @@ footer{background:var(--sky);padding:2rem 1.5rem;text-align:center}
     </h2>
     <p class="b-lg tmut" style="max-width:520px;margin:0 auto 1.5rem">Dos dispositivos, una experiencia diferente y muchas aventuras por descubrir.</p>
     <figure class="fc-prod">
-      <img src="images/product-pack.png" alt="Pack de 2 walkie-talkies con cámara, listo para enviar" loading="lazy">
+      <img src="images/foto-05-momento-regalo.jpg" alt="Niña abre el regalo y ve a su hermano en la pantalla del walkie-talkie rosado, junto a su papá y su abuela" width="1080" height="1080" loading="lazy">
     </figure>
     <p class="fc-lbl">Pack de 2 unidades</p>
     <span class="fc-price">$36.990 CLP</span>

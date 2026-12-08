@@ -67,10 +67,22 @@ Si no se agrega, la landing usa la fuente del sistema y sigue funcionando.
 | Texto destacado / Subtítulo | Dejar por defecto o ajustar |
 | Mostrar sección de video | Desactivar si aún no hay video |
 | URL del video | URL *embed* de YouTube: `https://www.youtube.com/embed/ID?rel=0` |
-| Imagen – Comunicación con video | Imagen 9:16 generada (ver `prompts/image-prompts.md`) |
-| Imagen – Aventuras | Imagen 9:16 generada |
-| Imagen – Funciones | `product-specs.png` (diagrama del fabricante) |
-| Imagen – Qué incluye | `product-pack.png` u otra foto real del contenido |
+| Imagen – Comunicación con video | `fotos/01-hermanos-viendose.jpg` |
+| Imagen – Aventuras | `fotos/03-aventura-plaza.jpg` |
+| Imagen – Para toda la familia | `fotos/02-mama-e-hijo.jpg` (si queda vacía, la sección no se muestra) |
+| Imagen – Funciones (infografía) | `fotos/06-infografia-funciones.jpg` |
+| Imagen – Funciones (acercamientos) | `fotos/07-acercamientos.jpg` |
+| Imagen – Funciones (diagrama del fabricante) | `images/product-specs.png` |
+| Imagen – Qué incluye | `images/product-pack.png` u otra foto real del contenido |
+| Imagen – Comparación | `fotos/08-comparacion.jpg` |
+| Imagen – Cierre (momento del regalo) | `fotos/05-momento-regalo.jpg` |
+
+### Sobre las fotos de la carpeta `fotos/`
+
+- Son imágenes referenciales generadas con IA a partir de las fotos reales del producto. No son fotos de clientes ni testimonios.
+- `04-primer-plano-manos.jpg` (9:16) no se usa en la landing: está pensada para anuncios e historias de Meta.
+- Los archivos `-base.jpg` son las versiones sin texto de la infografía, los acercamientos y la comparación, por si se quieren rotular de otra forma.
+- Regla usada en todas las escenas: el dispositivo tiene **solo cámara frontal**, por lo que quien lo usa siempre tiene la pantalla hacia su propia cara. Si se generan fotos nuevas, mantener esa regla.
 | Barra fija de compra | Activada por defecto; aparece al pasar el hero |
 | Tabla comparativa | Activada por defecto |
 

@@ -128,7 +128,7 @@
           </figure>
         {% else %}
           <div class="wt-ph-916">
-            <p class="wt-ph-txt">Imagen sección 3<br><small>Subir imagen 9:16 generada con IA</small></p>
+            <p class="wt-ph-txt">Imagen – Comunicación con video<br><small>Subir fotos/01-hermanos-viendose.jpg</small></p>
           </div>
         {% endif %}
       </div>
@@ -153,13 +153,34 @@
           </figure>
         {% else %}
           <div class="wt-ph-916">
-            <p class="wt-ph-txt">Imagen sección 4<br><small>Subir imagen 9:16 generada con IA</small></p>
+            <p class="wt-ph-txt">Imagen – Aventuras<br><small>Subir fotos/03-aventura-plaza.jpg</small></p>
           </div>
         {% endif %}
       </div>
     </div>
   </div>
 </section>
+
+{% if section.settings.img_family %}
+<section class="wt-ib wt-ib--700">
+  <div class="wt-ctr">
+    <div class="wt-ib-inner">
+      <div class="wt-ib-txt">
+        <span class="wt-ey">Para toda la familia</span>
+        <h2 class="wt-d-md">¡TAMBIÉN PARA JUGAR<br><span class="wt-ty">CON MAMÁ Y PAPÁ!</span></h2>
+        <p class="wt-tmut">Conexión privada: solo se comunican los dos dispositivos enlazados. En la casa, el patio o la plaza, con un alcance de hasta 100 metros.</p>
+      </div>
+      <div class="wt-ib-vis">
+        <figure class="wt-info-fig">
+          <img src="{{ section.settings.img_family | image_url: width: 720 }}"
+               alt="{{ section.settings.img_family.alt | default: 'Mamá ve a su hijo en la pantalla del walkie-talkie mientras él le habla desde el jardín' }}"
+               loading="lazy" width="360">
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
 
 <!-- ══ FEATURES ══ -->
 <section class="wt-ib wt-ib--700">
@@ -177,13 +198,29 @@
           {% endfor %}
         </ul>
       </div>
-      {% if section.settings.specs_image %}
-        <div class="wt-ib-vis">
-          <figure class="wt-info-fig">
-            <img src="{{ section.settings.specs_image | image_url: width: 720 }}"
-                 alt="{{ section.settings.specs_image.alt | default: 'Diagrama del walkie-talkie con cámara: botones, pantalla y dimensiones' }}"
-                 loading="lazy" width="360">
-          </figure>
+      {% if section.settings.img_infographic or section.settings.img_details or section.settings.specs_image %}
+        <div class="wt-ib-vis wt-ib-vis--stack">
+          {% if section.settings.img_infographic %}
+            <figure class="wt-info-fig">
+              <img src="{{ section.settings.img_infographic | image_url: width: 720 }}"
+                   alt="{{ section.settings.img_infographic.alt | default: 'Funciones del walkie-talkie con cámara: antena, cámara frontal, pantalla HD a color, parlante y carga USB-C' }}"
+                   loading="lazy" width="360">
+            </figure>
+          {% endif %}
+          {% if section.settings.img_details %}
+            <figure class="wt-info-fig">
+              <img src="{{ section.settings.img_details | image_url: width: 720 }}"
+                   alt="{{ section.settings.img_details.alt | default: 'Acercamientos: cámara frontal, pantalla HD a color y carga por USB-C' }}"
+                   loading="lazy" width="360">
+            </figure>
+          {% endif %}
+          {% if section.settings.specs_image %}
+            <figure class="wt-info-fig">
+              <img src="{{ section.settings.specs_image | image_url: width: 720 }}"
+                   alt="{{ section.settings.specs_image.alt | default: 'Diagrama del walkie-talkie con cámara: botones, pantalla y dimensiones' }}"
+                   loading="lazy" width="360">
+            </figure>
+          {% endif %}
         </div>
       {% endif %}
     </div>
@@ -311,6 +348,13 @@
       <span class="wt-ey">Comparación</span>
       <h2 class="wt-d-md wt-tc">¿POR QUÉ ELEGIR UN<br><span class="wt-ty">WALKIE-TALKIE CON CÁMARA?</span></h2>
     </div>
+    {% if section.settings.img_compare %}
+      <figure class="wt-info-fig wt-cmp-img">
+        <img src="{{ section.settings.img_compare | image_url: width: 1040 }}"
+             alt="{{ section.settings.img_compare.alt | default: 'Con un walkie-talkie tradicional solo se escuchan; con cámara y pantalla HD se ven y se escuchan' }}"
+             loading="lazy" width="520">
+      </figure>
+    {% endif %}
     <div class="wt-cmpw">
       <table class="wt-cmpt">
         <thead>
@@ -340,7 +384,12 @@
   <div class="wt-ctr" style="position:relative;z-index:2">
     <h2 class="wt-d-xl" style="margin-bottom:1rem">¡QUE COMIENCE<br><span class="wt-tsk">LA AVENTURA!</span></h2>
     <p class="wt-fc-sub">Dos dispositivos, una experiencia diferente y muchas aventuras por descubrir.</p>
-    {% if section.settings.hero_image %}
+    {% if section.settings.img_final %}
+      <figure class="wt-fc-prod wt-fc-prod--photo">
+        <img src="{{ section.settings.img_final | image_url: width: 720 }}"
+             alt="{{ section.settings.img_final.alt | default: 'Una niña abre el regalo y ve a su hermano en la pantalla del walkie-talkie, junto a su familia' }}" loading="lazy">
+      </figure>
+    {% elsif section.settings.hero_image %}
       <figure class="wt-fc-prod">
         <img src="{{ section.settings.hero_image | image_url: width: 520 }}" alt="Pack de 2 walkie-talkies" loading="lazy">
       </figure>
@@ -497,6 +546,10 @@
 .wt-cmp-note{margin-top:1rem;font-size:.76rem;color:var(--tx2);text-align:center}
 /* Final CTA */
 .wt-fc-sub{max-width:520px;margin:0 auto 1.5rem;font-size:1.1rem;font-weight:600;color:var(--tx)}
+.wt-ib-vis--stack{display:flex;flex-direction:column;gap:1rem}
+.wt-cmp-img{max-width:520px;margin:0 auto 1.5rem}
+.wt-fc-prod.wt-fc-prod--photo{max-width:340px}
+.wt-fc-prod img{width:100%;height:auto}
 .wt-fc-prod{max-width:260px;margin:2rem auto;filter:drop-shadow(0 18px 36px rgba(7,85,201,.28));animation:wt-pflt 4s ease-in-out infinite}
 .wt-fc-lbl{font-size:.86rem;font-weight:800;color:var(--tx2);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.4rem}
 .wt-fc-price{display:block;font-size:clamp(2.5rem,8vw,4rem);font-weight:900;color:var(--ink);line-height:1.1;margin-bottom:2rem}
@@ -626,12 +679,32 @@
     {
       "type": "image_picker",
       "id": "img_comm",
-      "label": "Imagen – Comunicación con video (9:16)"
+      "label": "Imagen – Comunicación con video",
+      "info": "Subir fotos/01-hermanos-viendose.jpg"
     },
     {
       "type": "image_picker",
       "id": "img_adventure",
-      "label": "Imagen – Aventuras (9:16)"
+      "label": "Imagen – Aventuras (9:16)",
+      "info": "Subir fotos/03-aventura-plaza.jpg"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_family",
+      "label": "Imagen – Para toda la familia",
+      "info": "Subir fotos/02-mama-e-hijo.jpg. Si queda vacía, la sección no se muestra."
+    },
+    {
+      "type": "image_picker",
+      "id": "img_infographic",
+      "label": "Imagen – Funciones (infografía)",
+      "info": "Subir fotos/06-infografia-funciones.jpg"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_details",
+      "label": "Imagen – Funciones (acercamientos)",
+      "info": "Subir fotos/07-acercamientos.jpg"
     },
     {
       "type": "image_picker",
@@ -642,6 +715,18 @@
       "type": "image_picker",
       "id": "included_image",
       "label": "Imagen – Qué incluye (pack completo)"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_compare",
+      "label": "Imagen – Comparación",
+      "info": "Subir fotos/08-comparacion.jpg. Se muestra sobre la tabla comparativa."
+    },
+    {
+      "type": "image_picker",
+      "id": "img_final",
+      "label": "Imagen – Cierre (momento del regalo)",
+      "info": "Subir fotos/05-momento-regalo.jpg. Si queda vacía, se usa la imagen principal."
     },
     {
       "type": "header",
