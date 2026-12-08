@@ -12,12 +12,12 @@
 | Pieza | Estado | Repo | Drive |
 |---|---|---|---|
 | Réplica unboxing (sin audio) | Lista | `creativos/walkie-replica/` | `drop/walkie-replica-unboxing` (falta el mp4 final, pesa más de 7,5 MB) |
-| C1 "¡Es mío!" v2 (con voces y cierre con texto, 37 s) | Listo, falta revisión de la usuaria | `creativos/c1-es-mio/c1_es_mio_v2.mp4` | `drop/c1-es-mio` (clips e imágenes; el mp4 final pesa 12,6 MB y no pasa por el conector) |
+| C1 "¡Es mío!" v3 (32 s, voces, mamá corta, cierre estilo landing con voz Cartesia) | Listo sin música | `creativos/c1-es-mio/c1_es_mio_v3.mp4` | `drop/c1-es-mio` (clips, imágenes y cierre; el mp4 final pesa 11,2 MB y no pasa por el conector) |
 | C2 | Pendiente | | |
 | C4 | Pendiente | | |
 
 ## Pendientes
-- C1 v3 (en curso): falta el clip de la mamá de espaldas que se da vuelta (imagen lista: creativos/c1-es-mio/tomas/c8c.png). APIMart sin saldo. Cierre nuevo listo: creativos/c1-es-mio/cierre_landing_cartesia.mp4. Después: música de fondo que elegirá la usuaria.
+- C1: falta agregar la música de fondo que elegirá la usuaria.
 - Pixel y VARIANT_ID en la landing.
 - Costo del producto para calcular el punto de equilibrio.
 - Conectar el Instagram de Oklollevo a la cuenta publicitaria.
