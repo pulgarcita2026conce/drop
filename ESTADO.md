@@ -12,7 +12,7 @@
 | Pieza | Estado | Repo | Drive |
 |---|---|---|---|
 | Réplica unboxing (sin audio) | Lista | `creativos/walkie-replica/` | `drop/walkie-replica-unboxing` (falta el mp4 final, pesa más de 7,5 MB) |
-| C1 "¡Es mío!" (con voces, 20,6 s) | Listo, falta revisión de la usuaria | `creativos/c1-es-mio/` | `drop/c1-es-mio` (clips, imágenes y hoja de tomas; el mp4 final pesa 9,6 MB y no pasa por el conector) |
+| C1 "¡Es mío!" v2 (con voces y cierre con texto, 37 s) | Listo, falta revisión de la usuaria | `creativos/c1-es-mio/c1_es_mio_v2.mp4` | `drop/c1-es-mio` (clips e imágenes; el mp4 final pesa 12,6 MB y no pasa por el conector) |
 | C2 | Pendiente | | |
 | C4 | Pendiente | | |
 
@@ -20,7 +20,7 @@
 - Pixel y VARIANT_ID en la landing.
 - Costo del producto para calcular el punto de equilibrio.
 - Conectar el Instagram de Oklollevo a la cuenta publicitaria.
-- Reclamar en APIMart 6 créditos retenidos (tarea task_01M9BT86G3G9EA9RFQ04485TS5).
+- Reclamar en APIMart créditos retenidos de 2 tareas trabadas: task_01M9BT86G3G9EA9RFQ04485TS5 y task_01M9BX3S93F5BED321AN6C23RB (6 créditos cada una).
 
 ## Cómo retomar
 Abrir una sesión nueva con este repositorio y decir: "lee ESTADO.md y seguimos".
