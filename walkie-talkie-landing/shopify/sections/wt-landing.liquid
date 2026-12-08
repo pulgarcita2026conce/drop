@@ -89,7 +89,7 @@
       {% else %}
         <a href="{{ section.settings.buy_url | default: '#' }}" class="wt-btn wt-btn-p">{% if section.settings.xmas_mode %}🎁 REGALAR EL PACK DE 2{% else %}🛒 COMPRAR AHORA{% endif %}</a>
       {% endif %}
-      <p class="wt-cta-note"><span class="wt-dot-live" aria-hidden="true"></span>Entrega estimada de 1 a 3 días, según cobertura</p>
+      <p class="wt-cta-note"><span class="wt-dot-live" aria-hidden="true"></span>Entrega estimada de 1 a 3 días en Santiago</p>
     </div>
   </div>
 </section>
@@ -412,7 +412,7 @@
         <li class="wt-oft"><span class="wt-ochk">✓</span>Cambiador de voz y filtros de video</li>
         <li class="wt-oft"><span class="wt-ochk">✓</span>Recargables por USB-C, sin pilas</li>
         <li class="wt-oft"><span class="wt-ochk">✓</span>Alcance de hasta 100 metros</li>
-        <li class="wt-oft"><span class="wt-ochk">✓</span>Envío desde Chile (1 a 3 días estimados)</li>
+        <li class="wt-oft"><span class="wt-ochk">✓</span>Despacho a todo Chile (1 a 3 días en Santiago)</li>
       </ul>
       {% capture offer_cta %}{% if section.settings.xmas_mode %}🎁 QUIERO REGALAR EL PACK{% else %}🎯 QUIERO MI PACK DE 2{% endif %}{% endcapture %}
       {% if product_ref %}
@@ -433,8 +433,8 @@
       <h2 class="wt-d-md wt-tc">¡RECIBE TU COMPRA<br><span class="wt-ty">EN CASA!</span></h2>
     </div>
     <div class="wt-tgrid">
-      <div class="wt-tcard"><div class="wt-ticon">🇨🇱</div><div class="wt-ttx"><h3>Despacho desde Chile</h3><p>Stock en Chile. Sin esperas internacionales.</p></div></div>
-      <div class="wt-tcard"><div class="wt-ticon">🚚</div><div class="wt-ttx"><h3>Entrega estimada 1 a 3 días</h3><p>Sujeto a cobertura y condiciones del proveedor.</p></div></div>
+      <div class="wt-tcard"><div class="wt-ticon">🇨🇱</div><div class="wt-ttx"><h3>Despacho a todo Chile</h3><p>Recibe tu pack en la puerta de tu casa.</p></div></div>
+      <div class="wt-tcard"><div class="wt-ticon">🚚</div><div class="wt-ttx"><h3>1 a 3 días en Santiago</h3><p>Entrega estimada. En regiones, el plazo depende de la cobertura del proveedor logístico.</p></div></div>
       <div class="wt-tcard"><div class="wt-ticon">🔒</div><div class="wt-ttx"><h3>Compra con confianza</h3><p>Pago seguro con Mercado Pago y políticas de cambio.</p></div></div>
     </div>
     {% assign pay_list = section.settings.pay_methods | split: ',' %}
@@ -473,7 +473,7 @@
       {% assign faq_blocks = section.blocks | where: "type", "faq_item" %}
       {% if faq_blocks.size == 0 %}
         <details class="wt-fi-"><summary>¿Cuántos dispositivos vienen?<span class="wt-fchev">▼</span></summary><div class="wt-fa">El pack incluye 2 dispositivos: uno rosa y uno celeste.</div></details>
-        <details class="wt-fi-"><summary>¿Cuánto demora el envío?<span class="wt-fchev">▼</span></summary><div class="wt-fa">Envío desde Chile con tiempo estimado de 1 a 3 días hábiles, sujeto a cobertura del proveedor logístico.</div></details>
+        <details class="wt-fi-"><summary>¿Cuánto demora el envío?<span class="wt-fchev">▼</span></summary><div class="wt-fa">Despachamos a todo Chile. En Santiago, la entrega estimada es de 1 a 3 días hábiles; en regiones, el plazo depende de la cobertura del proveedor logístico.</div></details>
       {% endif %}
     </div>
   </div>
@@ -550,7 +550,7 @@
       {% else %}
         <a href="{{ section.settings.buy_url | default: '#' }}" class="wt-btn wt-btn-p" style="padding:1.2rem 1.8rem;max-width:500px">🚀 ¡QUIERO MI PACK DE 2 DISPOSITIVOS!</a>
       {% endif %}
-      <p class="wt-cta-note"><span class="wt-dot-live" aria-hidden="true"></span>Envío estimado de 1 a 3 días desde Chile</p>
+      <p class="wt-cta-note"><span class="wt-dot-live" aria-hidden="true"></span>Despacho a todo Chile · 1 a 3 días en Santiago</p>
     </div>
   </div>
 </section>
@@ -1119,7 +1119,7 @@
           "type": "faq_item",
           "settings": {
             "question": "¿Cuánto demora el envío?",
-            "answer": "<p>El envío se realiza desde Chile con un tiempo estimado de 1 a 3 días hábiles, sujeto a cobertura y condiciones del proveedor logístico.</p>"
+            "answer": "<p>Despachamos a todo Chile. En Santiago, la entrega estimada es de 1 a 3 días hábiles; en regiones, el plazo depende de la cobertura del proveedor logístico.</p>"
           }
         },
         {

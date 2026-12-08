@@ -9,7 +9,7 @@
 - [ ] Todas las características mencionadas coinciden con la ficha del proveedor (video en vivo, pantalla HD, cambiador de voz, filtros, emparejamiento privado, hasta 100 m, hasta 7 días en espera, 63 g, USB-C, medidas 5,5 × 2,3 × 12,5 cm).
 - [ ] No se afirma edad recomendada, resistencia al agua, batería en uso continuo ni resolución de cámara sin confirmación.
 - [ ] La lista "qué incluye" coincide con lo que llega en la caja.
-- [ ] El plazo de entrega dice "estimado" y "según cobertura".
+- [ ] El plazo de entrega dice "estimado" y "en Santiago"; no se menciona stock ni envío "desde Chile".
 - [ ] Las imágenes generadas con IA no muestran funciones que el producto no tiene.
 
 ## Compra

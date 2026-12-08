@@ -127,7 +127,7 @@
           "type": "faq_item",
           "settings": {
             "question": "¿Cuánto demora el envío?",
-            "answer": "<p>El envío se realiza desde Chile con un tiempo estimado de 1 a 3 días hábiles, sujeto a cobertura y condiciones del proveedor logístico.</p>"
+            "answer": "<p>Despachamos a todo Chile. En Santiago, la entrega estimada es de 1 a 3 días hábiles; en regiones, el plazo depende de la cobertura del proveedor logístico.</p>"
           }
         },
         "faq-10": {
@@ -148,7 +148,7 @@
           "type": "faq_item",
           "settings": {
             "question": "¿Llega antes de Navidad?",
-            "answer": "<p>El envío sale desde Chile con una entrega estimada de 1 a 3 días hábiles, según la cobertura del proveedor logístico. Si es para Navidad, te recomendamos pedirlo con anticipación.</p>"
+            "answer": "<p>Despachamos a todo Chile, con una entrega estimada de 1 a 3 días hábiles en Santiago; en regiones, el plazo depende de la cobertura del proveedor logístico. Si es para Navidad, te recomendamos pedirlo con anticipación.</p>"
           }
         },
         "faq-pago": {
