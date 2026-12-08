@@ -1,4 +1,5 @@
 {
+  "layout": "landing",
   "sections": {
     "wt-landing": {
       "type": "wt-landing",
@@ -6,11 +7,25 @@
         "price_display": "$36.990 CLP",
         "hero_highlight": "AHORA TAMBIÉN",
         "hero_subtitle": "Dos walkie-talkies con cámara integrada para que los niños se comuniquen, se vean y creen sus propias aventuras.",
-        "show_video": true,
+        "show_video": false,
         "video_url": "",
         "show_sticky": true,
         "show_comparison": true,
-        "xmas_mode": true
+        "xmas_mode": true,
+        "hero_image": "shopify://shop_images/wt-pack-de-2-unidades.jpg",
+        "included_image": "shopify://shop_images/wt-pack-de-2-base.jpg",
+        "img_xmas_1": "shopify://shop_images/wt-n1-abren-la-caja.webp",
+        "img_xmas_2": "shopify://shop_images/wt-n2-juegan-los-dos.webp",
+        "img_xmas_3": "shopify://shop_images/wt-n3-abrazo.webp",
+        "img_xmas_girl": "shopify://shop_images/wt-g1-nina-feliz.webp",
+        "img_xmas_chat": "shopify://shop_images/wt-chat-tata.jpg",
+        "img_comm": "shopify://shop_images/wt-01-hermanos-viendose.jpg",
+        "img_family": "shopify://shop_images/wt-02-mama-e-hijo.jpg",
+        "img_adventure": "shopify://shop_images/wt-03-aventura-plaza.jpg",
+        "img_infographic": "shopify://shop_images/wt-06-infografia-funciones.jpg",
+        "img_details": "shopify://shop_images/wt-07-acercamientos.jpg",
+        "img_compare": "shopify://shop_images/wt-08-comparacion.jpg",
+        "specs_image": "shopify://shop_images/wt-product-specs.jpg"
       },
       "blocks": {
         "feature-1": {

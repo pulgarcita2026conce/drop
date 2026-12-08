@@ -16,6 +16,10 @@
   {% assign variant_id = product_ref.first_available_variant.id %}
 {% endif %}
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
 <div class="wt-landing" id="wt-landing-{{ section.id }}"
   {% if product_ref %}
     data-product-id="{{ product_ref.id }}"
@@ -746,10 +750,13 @@
             currency: root.dataset.currency
           });
         }
-        fetch('/cart/add.js',{
-          method:'POST',
-          headers:{'Content-Type':'application/json','Accept':'application/json'},
-          body: JSON.stringify({id: vid, quantity: 1})
+        /* Compra directa: vacía el carro para que siempre vaya 1 pack al pago */
+        fetch('/cart/clear.js',{method:'POST'}).catch(function(){}).then(function(){
+          return fetch('/cart/add.js',{
+            method:'POST',
+            headers:{'Content-Type':'application/json','Accept':'application/json'},
+            body: JSON.stringify({id: vid, quantity: 1})
+          });
         }).then(function(r){
           window.location.href = r.ok ? '/checkout' : fallback;
         }).catch(function(){
