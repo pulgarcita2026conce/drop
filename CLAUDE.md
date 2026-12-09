@@ -17,3 +17,28 @@
 - En Chile se dice **Viejo Pascuero**, nunca "Papá Noel".
 - Antes de generar en APIMart: hacer revisar el guion y los prompts por un agente y consultar a la usuaria si hay dudas. Verificar las frases de cada clip con la transcripción de Cartesia (`/stt`, modelo ink-whisper) antes de armar.
 - Usar siempre estos modelos al producir creativos (anuncios, estáticos, tomas de video), salvo que se pida otro explícitamente.
+
+## Al empezar una sesión
+
+- Leer `ESTADO.md` primero: tiene lo que está hecho, lo que está en vivo y lo pendiente. Actualizarlo al cerrar cada bloque de trabajo.
+- Responder en español simple, sin tecnicismos.
+
+## Tienda y activos
+
+- Tienda Shopify: **Llevalo** (www.obsessiveblancura.cl). Tema en vivo: "Landing blanqueador + walkie-talkies".
+- Las landings son sin menú: quien entra por un anuncio no puede navegar al resto del sitio. Mantenerlo así.
+- Antes de lanzar o reactivar anuncios, comprobar que el link del anuncio sea el mismo que la URL publicada del producto y que el tema en vivo tenga esa landing.
+- Meta (Oklollevo): cuenta publicitaria 1151247806837437, página LLEVALO.com, Instagram oklollevo, pixel 1470418770805731.
+- WhatsApp de atención: +56957414422 (Lucid Bot).
+
+## Preferencias para campañas de Meta
+
+- Campañas de ventas, ABO: un conjunto por creativo, $5.000 CLP al día cada uno.
+- Público: solo Región Metropolitana, 25+.
+- Sin catálogo, sin anuncios de colaboración ni "otros anunciantes", sin mejoras automáticas de IA en los creativos.
+- Link directo al producto, con UTMs. El texto de los anuncios lo escribe Claude.
+- CPA de referencia: $3.500 (como regla para apagar, no como tope de puja).
+
+## Créditos
+
+- Consultar a la usuaria antes de gastar créditos de generación (APIMart u otros).
