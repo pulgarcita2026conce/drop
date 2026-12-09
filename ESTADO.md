@@ -49,3 +49,9 @@ Abrir una sesión nueva con este repositorio y decir: "lee ESTADO.md y seguimos"
 - La original (`120254673287530209`, pixel de OkLollevo) sigue activa: entre las dos gastan $30.000/día. Pendiente que la usuaria decida si se pausa.
 - El pixel juguetes no había recibido ningún evento al crear la campaña: confirmar que esté instalado en Shopify.
 - Reportes programados (9:50, 14:50, 17:50, 20:50) cubren ambas campañas.
+
+## Blanqueador apagado (9-dic-2026)
+
+- A pedido de la usuaria se pausaron las dos campañas del blanqueador: "ABO-WEB BLANQUEADOR - REMARKETING" (120254269616310209) y "ABO-WA BLANQUEADOR VIÑA STGO" (120254271152050209). No vendían y casi no gastaban.
+- Siguen activas las dos de walkie-talkies (original y "pixel juguetes").
+- Aparece también activa "Peluche - Copia REMARKETING" (120240756707570209): se le preguntó a la usuaria si la apaga; no se tocó.
