@@ -25,3 +25,11 @@
 
 ## Cómo retomar
 Abrir una sesión nueva con este repositorio y decir: "lee ESTADO.md y seguimos".
+
+## Campaña Meta (publicada 2026-12-09)
+
+- Cuenta: OkLollevo.com (1151247806837437). Campaña `120254673287530209` "Walkie-Talkies Navidad | Ventas | ABO test creativos", objetivo Ventas, optimiza a Compra (píxel 1470418770805731), sin catálogo.
+- 3 conjuntos ABO a $5.000/día c/u, Chile 25+ abierto: C1 `120254673290160209`, C2 `120254673290320209`, C4 `120254673290350209`. Un anuncio de video por conjunto.
+- Link directo al producto con UTM (source=meta, medium=paid_social, campaign/term/content = nombres de campaña/conjunto/anuncio). Mejoras Advantage+ del creativo apagadas.
+- Videos alojados también en Archivos de Shopify (walkie_c1_es_mio.mp4, walkie_c2_viejo_pascuero.mp4, walkie_c4_regalo.mp4).
+- Pendiente: número de WhatsApp de Lucy Bot; el píxel solo registra PageView (verificar evento Purchase con compra de prueba); activar Mercado Pago en Shopify.
