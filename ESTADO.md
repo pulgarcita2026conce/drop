@@ -33,3 +33,11 @@ Abrir una sesión nueva con este repositorio y decir: "lee ESTADO.md y seguimos"
 - Link directo al producto con UTM (source=meta, medium=paid_social, campaign/term/content = nombres de campaña/conjunto/anuncio). Mejoras Advantage+ del creativo apagadas.
 - Videos alojados también en Archivos de Shopify (walkie_c1_es_mio.mp4, walkie_c2_viejo_pascuero.mp4, walkie_c4_regalo.mp4).
 - Pendiente: número de WhatsApp de Lucy Bot; el píxel solo registra PageView (verificar evento Purchase con compra de prueba); activar Mercado Pago en Shopify.
+
+### Actualización 2026-12-09 (tarde)
+
+- Público cambiado a **solo Región Metropolitana**, 25+ (los 3 conjuntos).
+- Texto de los anuncios con línea de WhatsApp (wa.me/56957414422).
+- Tema de Shopify publicado: **"Landing blanqueador + walkie-talkies"** (antes el tema en vivo no tenía la landing de walkie-talkies y el link del anuncio habría salido en blanco).
+- Verificado: link de los anuncios = URL del producto en la tienda (`/products/walkie-talkies-con-camara-pack-de-2`, plantilla `walkie-talkie`). Campaña y 3 anuncios ACTIVOS.
+- Pendiente: activar Mercado Pago + compra de prueba (el pixel aún no registra compras); revisar la landing desde el celular.
