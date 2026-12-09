@@ -41,3 +41,11 @@ Abrir una sesión nueva con este repositorio y decir: "lee ESTADO.md y seguimos"
 - Tema de Shopify publicado: **"Landing blanqueador + walkie-talkies"** (antes el tema en vivo no tenía la landing de walkie-talkies y el link del anuncio habría salido en blanco).
 - Verificado: link de los anuncios = URL del producto en la tienda (`/products/walkie-talkies-con-camara-pack-de-2`, plantilla `walkie-talkie`). Campaña y 3 anuncios ACTIVOS.
 - Pendiente: activar Mercado Pago + compra de prueba (el pixel aún no registra compras); revisar la landing desde el celular.
+
+### Campaña copia con pixel "juguetes" (9-dic-2026)
+
+- Campaña nueva `120254691160310209` "Walkie-Talkies Navidad | Ventas | ABO test creativos | pixel juguetes": copia de la original con el pixel **juguetes** (`1705347558032575`). Publicada y activa; anuncios en revisión al momento de crearla.
+- Conjuntos ($5.000/día, RM 25+): C1 `120254691168040209`, C2 `120254691168120209`, C4 `120254691168480209`. Anuncios: C1 `120254691170750209`, C2 `120254691170910209`, C4 `120254691171160209` (mismos creativos que la original).
+- La original (`120254673287530209`, pixel de OkLollevo) sigue activa: entre las dos gastan $30.000/día. Pendiente que la usuaria decida si se pausa.
+- El pixel juguetes no había recibido ningún evento al crear la campaña: confirmar que esté instalado en Shopify.
+- Reportes programados (9:50, 14:50, 17:50, 20:50) cubren ambas campañas.
