@@ -1,0 +1,3 @@
+from gen import *
+STYLE="Vertical 9:16 frame from a high-quality stylized 3D animated family Christmas film: soft rounded cartoon characters with big expressive eyes, warm cinematic lighting, rich detail. No text, no logos, no watermark. "
+images({"tomas":([],STYLE+"A mischievous 7-year-old Latino boy named Tomas with messy dark brown hair, freckles, wearing red pajamas with small white stars, standing in a cozy living room at night next to a decorated Christmas tree with warm lights. He holds a blue crayon and has just drawn a big scribble on the cream-colored wall behind him. He is frozen, eyes wide open, looking around startled and guilty as if he heard a voice. Medium shot, the boy fully visible from the knees up.")})
