@@ -42,3 +42,8 @@
 ## Créditos
 
 - Consultar a la usuaria antes de gastar créditos de generación (APIMart u otros).
+
+## Evaluación de campañas
+
+- Evaluar las campañas con `METODO_EVALUACION.md` (método de Trujillo, Vélez, Benjamín Cordero y el de la usuaria).
+- Ese archivo se copió con autorización de la usuaria desde Notion, solo el método general. La prohibición sobre Desechables Chiguayante sigue igual para todo lo demás.
