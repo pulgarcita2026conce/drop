@@ -55,3 +55,10 @@ Abrir una sesión nueva con este repositorio y decir: "lee ESTADO.md y seguimos"
 - A pedido de la usuaria se pausaron las dos campañas del blanqueador: "ABO-WEB BLANQUEADOR - REMARKETING" (120254269616310209) y "ABO-WA BLANQUEADOR VIÑA STGO" (120254271152050209). No vendían y casi no gastaban.
 - Siguen activas las dos de walkie-talkies (original y "pixel juguetes").
 - "Peluche - Copia REMARKETING" (120240756707570209) también se pausó a pedido de la usuaria (10-dic). Solo quedan activas las dos de walkie-talkies.
+
+## Campaña "pixel juguetes" apagada (10-dic-2026)
+
+- A pedido de la usuaria se pausó "Walkie-Talkies Navidad | ... | pixel juguetes" (120254691160310209): el pixel juguetes nunca recibió datos y la mitad de sus clics venía de anuncios dentro de apps/juegos.
+- Única campaña activa en la cuenta: la original de walkie-talkies (120254673287530209), 3 conjuntos a $5.000/día. No se cambiaron presupuestos.
+- Diagnóstico del 9-dic (Shopify): 68 visitas, 6 carritos, 5 llegaron al pago, 0 compras reales. Mostrar el anuncio sale caro ($12.000–$30.000 por mil vistas). Pendiente que la usuaria pruebe el pago desde el celular; hay 2 pagos abandonados de walkie-talkies por recuperar.
+- Ideas conversadas y no hechas: conjunto de prueba con público de padres; subir C2 a $10.000.
