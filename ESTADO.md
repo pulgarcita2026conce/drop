@@ -54,4 +54,4 @@ Abrir una sesión nueva con este repositorio y decir: "lee ESTADO.md y seguimos"
 
 - A pedido de la usuaria se pausaron las dos campañas del blanqueador: "ABO-WEB BLANQUEADOR - REMARKETING" (120254269616310209) y "ABO-WA BLANQUEADOR VIÑA STGO" (120254271152050209). No vendían y casi no gastaban.
 - Siguen activas las dos de walkie-talkies (original y "pixel juguetes").
-- Aparece también activa "Peluche - Copia REMARKETING" (120240756707570209): se le preguntó a la usuaria si la apaga; no se tocó.
+- "Peluche - Copia REMARKETING" (120240756707570209) también se pausó a pedido de la usuaria (10-dic). Solo quedan activas las dos de walkie-talkies.
