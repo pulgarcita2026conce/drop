@@ -62,3 +62,12 @@ Abrir una sesión nueva con este repositorio y decir: "lee ESTADO.md y seguimos"
 - Única campaña activa en la cuenta: la original de walkie-talkies (120254673287530209), 3 conjuntos a $5.000/día. No se cambiaron presupuestos.
 - Diagnóstico del 9-dic (Shopify): 68 visitas, 6 carritos, 5 llegaron al pago, 0 compras reales. Mostrar el anuncio sale caro ($12.000–$30.000 por mil vistas). Pendiente que la usuaria pruebe el pago desde el celular; hay 2 pagos abandonados de walkie-talkies por recuperar.
 - Ideas conversadas y no hechas: conjunto de prueba con público de padres; subir C2 a $10.000.
+
+## Todo apagado (12-dic-2026)
+
+- Otra sesión creó dos campañas más de walkie-talkies: "ABO Padres" (120254708637770209; conjuntos C1, C2, C4) y "CBO" (120254707994920209; un conjunto con 3 anuncios).
+- El 12-dic a las 07:59 (hora de Chile) quedaron en pausa las tres campañas de walkie-talkies (original, Padres y CBO). No fue esta sesión. Al 14-dic no hay ninguna campaña prendida en la cuenta.
+- Balance final (desde el 9-dic): $101.102 gastados, 16 carritos, 9 inicios de pago, 0 compras. Mejor video: C2 "Viejo Pascuero" (10 carritos, 5 inicios de pago con $22.861). C1 "Es mío" no trajo carritos.
+- Sospecha principal: problema en el pago (9 personas llegaron a pagar y ninguna compró). Pendiente que la usuaria pruebe una compra desde el celular entrando por el anuncio.
+- La conexión de Shopify con Claude pide iniciar sesión de nuevo (desde el 12-dic).
+- Reportes programados (9:50, 14:50, 17:50, 20:50) siguen corriendo; pendiente que la usuaria diga si se detienen mientras todo esté apagado.
