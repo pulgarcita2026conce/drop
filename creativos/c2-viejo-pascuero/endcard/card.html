@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:I;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf);font-weight:900}
+@font-face{font-family:I;src:url(file:///usr/share/fonts/opentype/inter/Inter-ExtraBold.otf);font-weight:800}
+@font-face{font-family:I;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf);font-weight:700}
+@font-face{font-family:I;src:url(file:///usr/share/fonts/opentype/inter/Inter-Medium.otf);font-weight:500}
+*{margin:0;box-sizing:border-box}
+body{width:720px;height:1280px;overflow:hidden;font-family:I,"Noto Color Emoji";
+ background:radial-gradient(ellipse at 50% 45%,#ffffff 0%,#eaf3ff 45%,#d6e8fb 100%);color:#0b2a6f;text-align:center;position:relative}
+.pill{position:absolute;top:70px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fff;border:2px solid #cfe0f7;border-radius:40px;padding:14px 34px;font-weight:800;font-size:25px;letter-spacing:1.5px;color:#1450c8;box-shadow:0 4px 14px rgba(20,80,200,.08)}
+h1{position:absolute;top:150px;width:100%;font-weight:900;font-size:70px;line-height:1.06;letter-spacing:-1px}
+h1 .b{color:#1d5be0}
+.card{position:absolute;top:430px;left:115px;width:490px;height:490px;border-radius:44px;background:linear-gradient(180deg,#f4f9ff,#dcebfc);box-shadow:0 18px 40px rgba(20,80,200,.18);overflow:hidden}
+.card img{position:absolute;left:50%;transform:translateX(-50%);top:58px;height:395px;-webkit-mask-image:radial-gradient(ellipse 72% 78% at 50% 50%,#000 74%,transparent 100%);mask-image:radial-gradient(ellipse 72% 78% at 50% 50%,#000 74%,transparent 100%)}
+.one{position:absolute;top:18px;left:50%;transform:translateX(-50%);background:#1d4ed8;color:#fff;font-weight:800;font-size:17px;padding:7px 20px;border-radius:30px;white-space:nowrap}
+.pack{position:absolute;bottom:26px;left:50%;transform:translateX(-50%) rotate(-2deg);white-space:nowrap;background:linear-gradient(90deg,#ffd23f,#ffa51f);color:#0b2a6f;font-weight:900;font-size:30px;padding:10px 26px;border-radius:30px;border:3px solid #fff;box-shadow:0 6px 16px rgba(255,150,0,.35)}
+.lbl{position:absolute;top:955px;width:100%;font-weight:700;font-size:28px;letter-spacing:3px;color:#33466e}
+.price{position:absolute;top:990px;width:100%;font-weight:900;font-size:96px;letter-spacing:-2px}
+.btn{position:absolute;top:1125px;left:40px;width:640px;height:104px;border-radius:60px;background:linear-gradient(90deg,#ffc928,#ff9a1a);box-shadow:0 10px 24px rgba(255,140,0,.4);font-weight:900;font-size:40px;line-height:104px;color:#0b2a6f;letter-spacing:.5px}
+.h{visibility:hidden}
+</style></head><body>
+<div class="pill" id="e1">🎄 NAVIDAD · PACK DE 2 DISPOSITIVOS</div>
+<h1 id="e2">¡ESTE AÑO, EL<br><span class="b">VIEJO PASCUERO</span><br>DEJA DOS!</h1>
+<div class="card" id="e3"><img src="prod.png"><div class="one">Uno para cada uno</div><div class="pack">PACK DE 2 UNIDADES</div></div>
+<div class="lbl" id="e4">2 WALKIE-TALKIES CON CÁMARA</div>
+<div class="price" id="e5">$36.990</div>
+<div class="btn" id="e6">🎁 ¡COMPRA AHORA!</div>
+<script>const s=+location.hash.slice(1)||6;for(let i=1;i<=6;i++)if(i>s)document.getElementById('e'+i).classList.add('h')</script>
+</body></html>
