@@ -71,3 +71,8 @@ Abrir una sesión nueva con este repositorio y decir: "lee ESTADO.md y seguimos"
 - Sospecha principal: problema en el pago (9 personas llegaron a pagar y ninguna compró). Pendiente que la usuaria pruebe una compra desde el celular entrando por el anuncio.
 - La conexión de Shopify con Claude pide iniciar sesión de nuevo (desde el 12-dic).
 - Reportes programados (9:50, 14:50, 17:50, 20:50) siguen corriendo; pendiente que la usuaria diga si se detienen mientras todo esté apagado.
+
+## 16 y 17-dic-2026
+- 16-dic: la conexión de Shopify con Claude volvió, pero quedó conectada a la tienda equivocada (Desechables Chiguayante), no a Llevalo. No se usó esa información. Pendiente que la usuaria la reconecte a Llevalo.
+- 17-dic: a pedido de la usuaria se detuvieron los reportes programados (9:50, 14:50, 17:50, 20:50). Quedaron en pausa, no borrados: se pueden volver a prender cuando haya una campaña activa.
+- Siguen todas las campañas en pausa y $0 de gasto desde el 12-dic.
